@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://screenreach-ghcapps.github.io/sitemap.xml
+Sitemap: https://screen-reach.github.io/sitemap.xml
