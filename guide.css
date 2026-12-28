@@ -1,0 +1,31 @@
+:root { --blue: #2d9cdb; --ink: #0c1a24; --page: #fff; --text: #0c1a24; --soft: #4c5d69; --mist: #eaf5fc; --line: #c5e2f3; --top: #2d9cdb; --link: #14699b; }
+:root.night { --page: #0b151c; --text: #e6eff5; --soft: #9fb3c1; --mist: #122330; --line: #24404f; --top: #0f2433; --link: #6cc0ee; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--text); font: 17px/1.65 Onest, "Segoe UI", Roboto, Tahoma, sans-serif; }
+.top { background: var(--top); color: var(--ink); padding: 18px 5%; }
+.night .top { color: #fff; }
+.top a { color: inherit; text-decoration: none; font-weight: 800; font-size: 21px; }
+.top img { width: 44px; height: 44px; border-radius: 12px; vertical-align: middle; margin-inline-end: 12px; }
+main { max-width: 780px; margin: 0 auto; padding: 28px 20px 72px; }
+.crumbs { font-size: 15px; color: var(--soft); margin: 0 0 28px; }
+h1 { font-size: 42px; font-size: clamp(31px, 6vw, 44px); line-height: 1.14; letter-spacing: -.02em; margin: 0 0 14px; }
+[dir=rtl] h1 { letter-spacing: 0; line-height: 1.35; }
+h2 { font-size: 26px; line-height: 1.25; margin: 44px 0 10px; }
+h3 { font-size: 18px; margin: 22px 0 2px; }
+p, li { color: var(--soft); }
+b { color: var(--text); }
+.lead { font-size: 19px; }
+li { margin-bottom: 10px; }
+ul, ol { padding-inline-start: 24px; }
+a { color: var(--link); }
+figure { margin: 32px 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--line); }
+figure.phone img { max-width: 340px; margin: 0 auto; }
+figcaption { font-size: 15px; color: var(--soft); text-align: center; margin-top: 10px; }
+.box { background: var(--mist); border-radius: 20px; padding: 20px 24px; margin: 28px 0; }
+.box p { margin: 0; }
+.go { display: inline-block; background: #0c1a24; color: #fff; text-decoration: none; font-weight: 600; border-radius: 999px; padding: 14px 26px; margin: 10px 0; }
+.night .go { background: #2d9cdb; color: #0c1a24; }
+a:focus-visible { outline: 3px solid #ffcf4a; outline-offset: 3px; }
+footer { border-top: 1px solid var(--line); padding: 24px 5%; font-size: 15px; color: var(--soft); text-align: center; }
+footer a { margin: 0 8px; }
