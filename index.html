@@ -52,7 +52,7 @@
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Remote desktop",
       "operatingSystem": "Android 9+, Android TV, Google TV, Windows 10, Windows 11",
-      "softwareVersion": "2.0",
+      "softwareVersion": "2.1",
       "url": "https://screen-reach.github.io/",
       "image": "https://screen-reach.github.io/icon.png",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -626,7 +626,7 @@
     <p>This is what ScreenReach looks like on a Windows laptop, on an Android phone and on a TV.</p>
     <div class="shots">
       <figure><img src="shot-laptop.png" width="1024" height="661" loading="lazy" alt="ScreenReach on Windows: this laptop's numbers on the left, and a box to type another device's numbers at the top"><figcaption>ScreenReach for Windows</figcaption></figure>
-      <figure class="phone"><img src="shot-phone.png" width="1080" height="1080" loading="lazy" alt="ScreenReach on Android: the home screen with a box to type another device's numbers"><figcaption>ScreenReach for Android</figcaption></figure>
+      <figure class="phone"><img src="shot-phone.png" width="800" height="836" loading="lazy" alt="ScreenReach on Android: the home screen with a box to type another device's numbers"><figcaption>ScreenReach for Android</figcaption></figure>
       <figure class="tvset"><div class="set"><img src="shot-tv.png" width="1920" height="1080" loading="lazy" alt="ScreenReach on a TV: the TV's own numbers and a box to type another device's numbers on the left, recent sessions and the devices on this Wi-Fi on the right"></div><div class="stand" aria-hidden="true"></div><figcaption>ScreenReach for Android TV and Google TV</figcaption></figure>
     </div>
   </section>
@@ -869,19 +869,19 @@
   const release = 'https://github.com/screen-reach/screen-reach.github.io/releases/latest/download/';
   const apps = {
     windows: {
-      file: online ? `${release}ScreenReach-Windows.exe` : '../App updates/ScreenReach-Laptop-2.0.exe',
-      label: 'Download for Windows', version: 'Version 2.0', size: '108 MB', needs: 'Windows 10 or 11',
+      file: online ? `${release}ScreenReach-Windows.exe` : '../App updates/ScreenReach-Laptop-2.1.exe',
+      label: 'Download for Windows', version: 'Version 2.1', size: '108 MB', needs: 'Windows 10 or 11',
       how: '<b>Windows may say "unknown publisher".</b> Press More info, then Run anyway. The first time, allow it on private networks.',
     },
     android: {
-      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.0.apk',
-      label: 'Download for Android', version: 'Version 2.0', size: '27 MB', needs: 'Android 9 or newer',
+      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.1.apk',
+      label: 'Download for Android', version: 'Version 2.1', size: '27 MB', needs: 'Android 9 or newer',
       how: '<b>Open the file when it has downloaded.</b> If Android asks, allow installing apps from your browser. With this version others can see your phone, but not control it; you can still control other devices from it. Had an older ScreenReach from this site? Uninstall it first.',
     },
     // Android TV / Google TV: the same file as the phone; on a TV the app changes its look for the remote.
     tv: {
-      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.0.apk',
-      label: 'Download for TV', version: 'Version 2.0', size: '27 MB', needs: 'Android TV or Google TV',
+      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.1.apk',
+      label: 'Download for TV', version: 'Version 2.1', size: '27 MB', needs: 'Android TV or Google TV',
       how: '<b>The same app as for phones: on a TV it works with the remote.</b> Easiest way: on the TV, get the free Downloader app from the Play Store, open it and type screen-reach.github.io, then pick TV here and download. If the TV asks, allow installing apps from Downloader. Others can see the TV\'s screen, and you can use your other devices from the TV.',
     },
   };
