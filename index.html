@@ -371,6 +371,11 @@
   .real figure { margin: 0; }
   .real img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--card-line); box-shadow: 0 24px 50px -26px #0c1a24aa; background: #121212; }
   .real figure.phone img { border-radius: 28px; max-width: 300px; margin: 0 auto; }
+  /* The TV: a wide one under the other two, with a thin frame and a stand. */
+  .real figure.tvset { grid-column: 1 / -1; width: 100%; max-width: 940px; margin: 28px auto 0; }
+  .real .set { background: #14222c; border-radius: 16px; padding: 10px 10px 14px; box-shadow: 0 24px 50px -26px #0c1a24aa; }
+  .real .set img { border: 0; border-radius: 8px; box-shadow: none; }
+  .real .stand { width: 34%; height: 26px; margin: 0 auto; background: linear-gradient(#6d7f8a, #6d7f8a) center top / 22% 18px no-repeat, linear-gradient(#a9b7c0, #a9b7c0) center bottom / 100% 8px no-repeat; }
   .real figcaption { color: var(--soft); font-size: 15px; margin-top: 12px; text-align: center; }
 
   /* How it stays safe: more points, and the privacy policy */
@@ -614,10 +619,11 @@
 
   <section class="band real" id="app">
     <h2>The real app</h2>
-    <p>This is what ScreenReach looks like on a Windows laptop and on an Android phone.</p>
+    <p>This is what ScreenReach looks like on a Windows laptop, on an Android phone and on a TV.</p>
     <div class="shots">
       <figure><img src="shot-laptop.png" width="1024" height="661" loading="lazy" alt="ScreenReach on Windows: this laptop's numbers on the left, and a box to type another device's numbers at the top"><figcaption>ScreenReach for Windows</figcaption></figure>
       <figure class="phone"><img src="shot-phone.png" width="1080" height="1080" loading="lazy" alt="ScreenReach on Android: the home screen with a box to type another device's numbers"><figcaption>ScreenReach for Android</figcaption></figure>
+      <figure class="tvset"><div class="set"><img src="shot-tv.png" width="1920" height="1080" loading="lazy" alt="ScreenReach on a TV: the TV's own numbers and a box to type another device's numbers on the left, recent sessions and the devices on this Wi-Fi on the right"></div><div class="stand" aria-hidden="true"></div><figcaption>ScreenReach for Android TV and Google TV</figcaption></figure>
     </div>
   </section>
 
