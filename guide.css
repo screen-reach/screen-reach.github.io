@@ -10,6 +10,7 @@ main { max-width: 780px; margin: 0 auto; padding: 28px 20px 72px; }
 .crumbs { font-size: 15px; color: var(--soft); margin: 0 0 28px; }
 h1 { font-size: 42px; font-size: clamp(31px, 6vw, 44px); line-height: 1.14; letter-spacing: -.02em; margin: 0 0 14px; }
 [dir=rtl] h1 { letter-spacing: 0; line-height: 1.35; }
+html[lang=ar] body { font-family: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; line-height: 1.8; }
 h2 { font-size: 26px; line-height: 1.25; margin: 44px 0 10px; }
 h3 { font-size: 18px; margin: 22px 0 2px; }
 p, li { color: var(--soft); }
