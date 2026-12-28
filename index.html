@@ -201,15 +201,7 @@
   .safe p { color: #b7c8d3; margin-top: 8px; }
   .safe h3 { color: var(--sun); }
 
-  .tip { background: var(--sun); color: var(--ink); }
-  :root.night .tip { background: #e6b53c; }
-  .tip > div { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px; }
-  .tip p { font-size: 19px; margin-top: 14px; max-width: 34em; }
 
-  .tip .button.dark { background: var(--ink); color: #fff; }
-  /* Tips aren't set up yet: online the tip button and link stay away. */
-  .online [data-tip] { display: none !important; }
-  .online [data-no-tip][hidden] { display: block; }
 
   /* Questions (the same ones are in the hidden label for Google at the top: change both together) */
   .faq .qs { max-width: 820px; margin-top: 36px; }
@@ -255,7 +247,6 @@
   .nogap .devices .device { margin: 8px; }
   .nogap .bar i { margin-left: 18px; }
   .nogap .card .facts span { margin: 4px 11px; }
-  .nogap .tip > div > a { margin-top: 24px; }
   .nogap footer > * + * { margin-left: 16px; }
 
   /* Sign in with Google (Firebase): the button in the menu bar and the account window. Hidden until the sign-in script
@@ -473,7 +464,7 @@
     <img src="icon.png" alt="ScreenReach logo"><b>ScreenReach</b>
     <nav>
       <button class="menu-open" type="button" aria-expanded="false" aria-controls="menu"><span class="long">Why ScreenReach</span><span class="short">Menu</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-      <a href="#how">How it works</a><a href="#demo">Try it</a><a href="#safe">Safety</a><a href="#tip" data-tip>Give a tip</a>
+      <a href="#how">How it works</a><a href="#demo">Try it</a><a href="#safe">Safety</a>
       <a class="outline" href="#download">Downloads</a>
       <button class="signin" type="button" data-signin hidden><span>Sign in</span></button>
       <button class="theme" type="button" role="switch" aria-checked="false" aria-label="Dark look">
@@ -485,7 +476,7 @@
     </nav>
     <div class="menu" id="menu">
       <div><h3>Benefits</h3>
-        <a href="#tip">Free, with nothing locked</a><a href="#how">Sign in with Google, nothing to fill in</a><a href="#safe">You're always asked first</a><a href="#safe">Encrypted all the way</a></div>
+        <a href="#why">Free, with nothing locked</a><a href="#how">Sign in with Google, nothing to fill in</a><a href="#safe">You're always asked first</a><a href="#safe">Encrypted all the way</a></div>
       <div><h3>Features</h3>
         <a href="#how">See and control the screen</a><a href="#uses">Type with a real keyboard</a><a href="#uses">Copy and paste across</a><a href="#uses">From another Wi-Fi too</a><a href="#uses">Chat while you share</a><a href="#uses">Fast, Normal or Sharp</a></div>
       <div><h3>By need</h3>
@@ -643,13 +634,6 @@
       <li><h3>Watching only, if you like</h3><p>Turn control off in Settings, and others can only look, never click or type.</p></li>
     </ul>
     <p class="more">What we keep, and why, is in our <a href="privacy.html">privacy policy</a>.</p>
-  </section>
-
-  <section class="band tip" id="tip">
-    <div>
-      <div><h2>Free, and it stays free</h2><p data-tip>If ScreenReach helped you, you can give any amount you like. You get the same app either way.</p><p data-no-tip hidden>Every feature is included, with no ads.</p></div>
-      <a class="button dark" href="#" data-tip data-soon>Give a tip</a>
-    </div>
   </section>
 
   <section class="band faq" id="faq">
