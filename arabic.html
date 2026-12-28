@@ -44,8 +44,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
 <style>
-  :root { color-scheme: light; --blue: #2d9cdb; --page: #fff; --text: #0c1a24; --soft: #4c5d69; --mist: #eaf5fc; --line: #d3e5f0; --top: #2d9cdb; --top-text: #0c1a24; --card: #fff; --link: #14699b; --strong: #0c1a24; --strong-text: #fff; }
-  :root.night { color-scheme: dark; --page: #0b151c; --text: #e6eff5; --soft: #a3b7c4; --mist: #101f2a; --line: #24404f; --top: #0f2433; --top-text: #fff; --card: #14222c; --link: #6cc0ee; --strong: #2d9cdb; --strong-text: #0c1a24; }
+  :root { color-scheme: light; --ink: #0c1a24; --card-line: #d3e5f0; --blue: #2d9cdb; --page: #fff; --text: #0c1a24; --soft: #4c5d69; --mist: #eaf5fc; --line: #d3e5f0; --top: #2d9cdb; --top-text: #0c1a24; --card: #fff; --link: #14699b; --strong: #0c1a24; --strong-text: #fff; }
+  :root.night { color-scheme: dark; --card-line: #24404f; --page: #0b151c; --text: #e6eff5; --soft: #a3b7c4; --mist: #101f2a; --line: #24404f; --top: #0f2433; --top-text: #fff; --card: #14222c; --link: #6cc0ee; --strong: #2d9cdb; --strong-text: #0c1a24; }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
   body { margin: 0; background: var(--page); color: var(--text); font: 18px/1.8 "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif; }
@@ -123,6 +123,77 @@
     .look { font-size: 15px; padding: 3px 10px; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  /* Try a connection: a phone and a laptop you can press on */
+  .demo { background: var(--mist); }
+  .modes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  .modes button { font: inherit; font-weight: 700; font-size: 17px; padding: 12px 22px; border-radius: 999px; border: 2px solid var(--line); background: var(--card); color: var(--text); cursor: pointer; }
+  .modes button[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: #fff; }
+  :root.night .modes button[aria-selected="true"] { background: var(--blue); border-color: var(--blue); color: var(--ink); }
+  .rig { display: grid; grid-template-columns: 236px minmax(0, 560px); justify-content: center; gap: 36px; align-items: end; margin-top: 30px; }
+  .dev .who { display: inline-block; margin-bottom: 10px; padding: 4px 12px; border-radius: 999px; font-size: 14px; font-weight: 700; background: var(--card); color: var(--soft); border: 1px solid var(--card-line); }
+  .dev .who.me { background: var(--blue); color: var(--ink); border-color: var(--blue); }
+  .dphone .body { height: 452px; background: #14222c; border-radius: 36px; padding: 12px; box-shadow: 0 24px 40px -22px #0c1a24aa; }
+  .dlaptop .body { background: #14222c; border-radius: 20px 20px 6px 6px; padding: 12px; }
+  .dlaptop .scr { height: 330px; }
+  .dlaptop .base { height: 16px; margin: 0 -26px; border-radius: 0 0 14px 14px; background: linear-gradient(#e9eef1, #a9b7c0); }
+  .scr { position: relative; height: 100%; overflow: hidden; border-radius: 26px; background: #121212; color: #fff; padding: 16px; font-size: 13px; line-height: 1.35; }
+  .dlaptop .scr { border-radius: 10px; background: #0e1a22; }
+  .scr .t { font-size: 20px; font-weight: 800; }
+  .scr .lab { color: #9aa7b0; font-size: 11px; font-weight: 700; margin-top: 16px; }
+  .scr .tile { background: #2a2a2a; border-radius: 16px; padding: 12px 14px; margin-top: 8px; }
+  .dlaptop .scr .tile { background: #182833; max-width: 260px; }
+  .scr .num { color: #4bb3ee; font-size: 26px; font-weight: 800; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dphone .scr .num { font-size: 19px; } /* ten numbers fit the small phone */
+  .scr .ok { color: #9aa7b0; }
+  .scr .ok::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #53c27c; margin-left: 6px; }
+  .scr .field { display: flex; align-items: center; justify-content: space-between; min-height: 46px; padding: 6px 14px 6px 6px; border-radius: 14px; background: #2a2a2a; color: #9aa7b0; font-size: 15px; font-variant-numeric: tabular-nums; cursor: pointer; border: 0; width: 100%; font-family: inherit; text-align: right; }
+  .scr .field.typed { color: #fff; font-weight: 700; }
+  .scr .go { width: 36px; height: 36px; border-radius: 11px; background: #333; display: grid; place-items: center; flex: none; }
+  .scr .go.on { background: var(--blue); }
+  .scr .go svg { width: 18px; height: 18px; }
+  .scr .center { position: absolute; top: 0; right: 0; bottom: 0; left: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 18px; gap: 10px; }
+  .scr .dlg { background: #232f37; border-radius: 18px; padding: 18px; max-width: 290px; text-align: right; box-shadow: 0 16px 30px -10px #000; }
+  .scr .dlg b { display: block; font-size: 15px; margin-bottom: 4px; }
+  .scr .pick { margin-top: 14px; }
+  .scr .pick button { font: inherit; font-weight: 700; font-size: 14px; padding: 10px; border-radius: 12px; border: 0; cursor: pointer; background: #333; color: #ff9d92; }
+  .scr .pick button + button { background: var(--blue); color: var(--ink); }
+  .scr .pic { position: absolute; top: 0; right: 0; bottom: 0; left: 0; }
+  .scr .pic svg { width: 100%; height: 100%; display: block; }
+  .scr .sbar { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); display: flex; align-items: center; gap: 10px; white-space: nowrap; background: #fff; color: var(--ink); border-radius: 12px; padding: 6px 6px 6px 12px; font-weight: 700; font-size: 12px; box-shadow: 0 8px 18px -8px #000; }
+  .scr .sbar button { font: inherit; border: 0; border-radius: 9px; padding: 6px 12px; background: #d93a2b; color: #fff; cursor: pointer; }
+  .scr .end { position: absolute; left: 10px; right: 10px; bottom: 10px; text-align: center; }
+  .scr .end button { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 9px 14px; background: #2a2a2a; color: #fff; cursor: pointer; }
+  .scr .wait { width: 30px; height: 30px; border-radius: 50%; border: 3px solid #333; border-top-color: var(--blue); animation: turn 1s linear infinite; }
+  .scr .again { font: inherit; font-weight: 700; border: 0; border-radius: 12px; padding: 10px 16px; background: var(--blue); color: var(--ink); cursor: pointer; }
+  .scr .pic .mouse { position: absolute; width: 18px; height: 26px; animation: wander 5s ease-in-out infinite; }
+  @keyframes wander { 0% { left: 30%; top: 40%; } 35% { left: 62%; top: 30%; } 70% { left: 48%; top: 64%; } 100% { left: 30%; top: 40%; } }
+  .next { animation: ping 1.4s ease-out infinite; }
+  @keyframes ping { 0% { box-shadow: 0 0 0 0 rgba(75, 179, 238, .8); } 100% { box-shadow: 0 0 0 14px rgba(75, 179, 238, 0); } }
+  .guide { margin-top: 30px; background: var(--card); border: 1px solid var(--card-line); border-radius: 24px; padding: 24px 26px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px 30px; align-items: center; }
+  .guide ol { display: grid; gap: 8px; counter-reset: s; }
+  .guide li { counter-increment: s; display: flex; gap: 12px; align-items: baseline; color: var(--soft); }
+  .guide li::before { content: counter(s); flex: none; width: 28px; height: 28px; line-height: 28px; text-align: center; border-radius: 50%; background: var(--mist); color: var(--soft); font-weight: 800; font-size: 14px; }
+  .guide li.now { color: var(--text); font-weight: 700; }
+  .guide li.now::before { background: var(--blue); color: var(--ink); }
+  .guide li.done::before { content: "✓"; background: #53c27c; color: #fff; }
+  .guide .say { grid-column: 1 / -1; font-size: 18px; padding-top: 14px; border-top: 1px solid var(--card-line); }
+  .guide .restart { font: inherit; font-weight: 700; border: 2px solid var(--line); border-radius: 14px; padding: 10px 16px; background: none; color: var(--text); cursor: pointer; align-self: start; }
+  @keyframes turn { to { transform: rotate(360deg); } }
+  .rig { grid-gap: 36px; }
+  .band .scr p, .band .guide ol { margin: 0; padding: 0; list-style: none; }
+  .scr .pick { display: flex; gap: 8px; }
+  .scr .go svg { transform: scaleX(-1); }
+  .scr .pic svg { direction: ltr; }
+  .scr .tile .num { text-align: right; }
+  .scr .typed .n { direction: ltr; unicode-bidi: isolate; }
+  @media (max-width: 860px) {
+    .rig { grid-template-columns: minmax(0, 1fr); grid-gap: 26px; }
+    .dphone { width: 236px; margin: 0 auto; }
+    .dlaptop .scr { height: 270px; }
+    .dlaptop .base { margin: 0 -14px; }
+    .guide { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (prefers-reduced-motion: reduce) { .next, .scr .wait, .scr .pic .mouse { animation: none; } }
 </style>
 <script data-goatcounter="https://screenreach.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -131,7 +202,7 @@
   <header>
     <img src="icon.png" width="44" height="44" alt=""><b>ScreenReach</b>
     <nav>
-      <a class="far" href="#how">طريقة الاستخدام</a><a class="far" href="#safe">الأمان</a><a class="far" href="#download">التحميل</a>
+      <a class="far" href="#how">طريقة الاستخدام</a><a class="far" href="#demo">جرّب بنفسك</a><a class="far" href="#safe">الأمان</a><a class="far" href="#download">التحميل</a>
       <a href="./" lang="en" hreflang="en">English</a>
       <button class="look" type="button">داكن</button>
     </nav>
@@ -176,7 +247,47 @@
     </ol>
   </div></section>
 
-  <section class="band" id="uses"><div class="in">
+  <section class="band" id="demo"><div class="in">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#ff9f5a"/><stop offset="1" stop-color="#ffe0a3"/></linearGradient></defs>
+        <symbol id="desk" viewBox="0 0 560 350">
+          <rect width="560" height="350" fill="url(#sky)"/>
+          <circle cx="418" cy="112" r="44" fill="#fff4cf"/>
+          <path d="M0 232q120-34 250-12t310-14v144H0z" fill="#f0a35c"/>
+          <path d="M300 236 420 108l120 128z" fill="#e58a3c"/><path d="M420 108l120 128h-84z" fill="#b65f27"/>
+          <path d="M214 244 292 160l78 84z" fill="#ee9a4b"/><path d="M292 160l78 84h-54z" fill="#c26c2e"/>
+          <path d="M0 262q150-42 300-12t260-16v116H0z" fill="#cf7334"/>
+          <path d="M0 306q190-44 350-14t210-8v66H0z" fill="#9c4b23"/>
+          <rect x="40" y="42" width="244" height="186" rx="10" fill="#5a2a14" opacity=".28"/>
+          <rect x="34" y="34" width="244" height="186" rx="10" fill="#fff"/>
+          <path d="M34 58V44a10 10 0 0 1 10-10h224a10 10 0 0 1 10 10v14z" fill="#dcebf5"/>
+          <text x="48" y="51" font-size="12" font-weight="600" fill="#0c1a24">رحلة إلى أسوان</text>
+          <path d="m256 42 8 8m0-8-8 8" stroke="#0c1a24" stroke-width="1.6" stroke-linecap="round"/>
+          <rect x="50" y="74" width="92" height="68" rx="6" fill="#8fd0f2"/><path d="M50 124q26-14 48-4t44-8v24a6 6 0 0 1-6 6H56a6 6 0 0 1-6-6z" fill="#1f7fb8"/><path d="m92 118 2-32 22 30z" fill="#fff"/>
+          <g fill="#c9d6de"><rect x="156" y="78" width="104" height="9" rx="4.500"/><rect x="156" y="96" width="88" height="9" rx="4.500"/><rect x="156" y="114" width="98" height="9" rx="4.500"/><rect x="50" y="158" width="210" height="9" rx="4.500"/><rect x="50" y="176" width="186" height="9" rx="4.500"/></g>
+          <rect x="50" y="195" width="70" height="14" rx="7" fill="#2d9cdb"/>
+          <rect y="322" width="560" height="28" fill="#1b1210" opacity=".86"/>
+          <g><rect x="236" y="328" width="16" height="16" rx="4" fill="#2d9cdb"/><rect x="260" y="328" width="16" height="16" rx="4" fill="#ffcf4a"/><rect x="284" y="328" width="16" height="16" rx="4" fill="#fff"/><rect x="308" y="328" width="16" height="16" rx="4" fill="#53c27c"/></g>
+          <text x="544" y="340" font-size="11" fill="#fff" text-anchor="end">18:42</text>
+        </symbol>
+    </svg>
+    <h2>جرّب الاتصال هنا</h2>
+    <p>اضغط على الأزرار في الموبايل واللابتوب بالأسفل، تمامًا كما في البرنامج. هذا مثال للشرح فقط ولا يُرسل أي شيء.</p>
+    <div class="modes" role="tablist" aria-label="المثال">
+      <button type="button" role="tab" data-mode="out" aria-selected="true">أنت تتصل بشخص</button>
+      <button type="button" role="tab" data-mode="in" aria-selected="false">شخص يطلب الاتصال بك</button>
+    </div>
+    <div class="rig">
+      <div class="dev dphone"><span class="who" data-who="phone"></span><div class="body"><div class="scr" data-scr="phone" aria-live="polite"></div></div></div>
+      <div class="dev dlaptop"><span class="who" data-who="laptop"></span><div class="body"><div class="scr" data-scr="laptop" aria-live="polite"></div></div><div class="base"></div></div>
+    </div>
+    <div class="guide">
+      <ol data-steps></ol>
+      <button class="restart" type="button" data-restart>ابدأ من جديد</button>
+      <p class="say" data-say></p>
+    </div>
+  </div></section>
+
+  <section class="band mist" id="uses"><div class="in">
     <h2>ماذا تقدر أن تفعل؟</h2>
     <ul class="grid">
       <li><h3>استخدم اللابتوب وأنت على الكنبة</h3><p>إصبعك يحرّك الماوس، وتقدر تكبّر الكلام الصغير، وكيبورد الموبايل يظهر وحده عند الكتابة.</p></li>
@@ -236,6 +347,101 @@
     });
     name();
   })();
+
+  // "Try the connection here": the same example as on the English page, in Arabic. Nothing is sent anywhere.
+  const demo = document.getElementById('demo');
+  const scr = { phone: demo.querySelector('[data-scr="phone"]'), laptop: demo.querySelector('[data-scr="laptop"]') };
+  const whoTag = { phone: demo.querySelector('[data-who="phone"]'), laptop: demo.querySelector('[data-who="laptop"]') };
+  const stepsList = demo.querySelector('[data-steps]');
+  const say = demo.querySelector('[data-say]');
+  const arrow = '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 9h9m-4-4 4 4-4 4" fill="none" stroke="#0c1a24" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  const picture = (fit) => '<div class="pic"><svg viewBox="0 0 560 350" preserveAspectRatio="xMidYMid ' + fit + '" aria-hidden="true"><use href="#desk" xlink:href="#desk" width="560" height="350"/></svg>' +
+    '<svg class="mouse" viewBox="0 0 20 28" aria-hidden="true"><path d="M1 1v22l5.500-5 3.700 8.300 4-1.800-3.700-8.200 7.500-.5z" fill="#fff" stroke="#0c1a24" stroke-width="1.600" stroke-linejoin="round"/></svg></div>';
+  const examples = {
+    out: {
+      phone: 'موبايلي', phoneNum: '4 742 118 503', laptop: 'لابتوب سامي', laptopNum: '9 216 486 895', tags: { phone: 'أنت', laptop: 'سامي' }, me: 'phone',
+      steps: ['اكتب الأرقام العشرة للجهاز الآخر', 'يرى الطرف الآخر من يطلب الاتصال ويضغط Accept', 'ترى شاشته، ويقدر أي منكما أن ينهي الاتصال'],
+      say: {
+        start: 'اضغط على الخانة في موبايلك لكتابة الأرقام العشرة للابتوب سامي.',
+        typing: 'جارٍ كتابة الأرقام العشرة…',
+        typed: 'الآن اضغط على السهم الأزرق للاتصال.',
+        asking: 'لابتوب سامي يعرض من يطلب الاتصال. تخيّل أنك سامي: اضغط Accept للقبول أو Decline للرفض.',
+        on: 'أنت ترى لابتوب سامي وتقدر تستخدمه من موبايلك. يقدر سامي أن يضغط Stop في أي لحظة، وتقدر أنت أن تضغط Disconnect.',
+        no: 'سامي رفض، فلم تتم مشاركة أي شيء. هكذا يعمل دائمًا: لا اتصال بدون Accept.',
+        ended: 'انتهى الاتصال. جرّب الآن المثال الآخر: شخص يطلب الاتصال بك.',
+      },
+    },
+    in: {
+      phone: 'موبايل منى', phoneNum: '7 531 207 664', laptop: 'اللابتوب بتاعي', laptopNum: '9 216 486 895', tags: { phone: 'منى', laptop: 'أنت' }, me: 'laptop',
+      steps: ['شخص يكتب أرقامك العشرة', 'اللابتوب يسألك أولًا: Accept أو Decline', 'يرى شاشتك، وتضغط Stop لإنهاء الاتصال'],
+      say: {
+        start: 'منى تريد مساعدتك. اضغط على الخانة في موبايل منى لكتابة أرقام اللابتوب العشرة.',
+        typing: 'منى تكتب أرقامك العشرة…',
+        typed: 'اضغط على السهم الأزرق في موبايل منى لإرسال الطلب.',
+        asking: 'اللابتوب يسألك أولًا ويعرض من يطلب. لم تتم مشاركة أي شيء بعد. اضغط Accept للقبول أو Decline للرفض.',
+        on: 'منى ترى شاشتك الآن وتقدر تساعدك. الشريط في الأعلى يوضح ذلك. اضغط Stop وقتما تريد.',
+        no: 'أنت رفضت، فلا ترى منى أي شيء. تصلها فقط رسالة بأنك رفضت.',
+        ended: 'أنهيت الاتصال. لا تقدر منى أن ترى شاشتك بعد الآن.',
+      },
+    },
+  };
+  let ex = examples.out;
+  let state = 'start';
+  let typed = '';
+  let typer = 0;
+  const home = (name, num, wifi) => `<div class="t">ScreenReach</div><div class="tile"><div class="lab" style="margin-top:0">هذا الجهاز</div>${name}<div class="num">${num}</div><div class="ok">${wifi ? 'جاهز، ومن أي واي فاي آخر' : 'جاهز'}</div></div>`;
+  const center = (inner) => `<div class="center">${inner}</div>`;
+  function draw() {
+    const s = state;
+    let phone = home(ex.phone, ex.phoneNum, false) + '<div class="lab">الجهاز الآخر</div>';
+    if (s === 'start') phone += `<button class="field next" type="button" data-act="type">اكتب أرقامه<span class="go">${arrow}</span></button>`;
+    else if (s === 'typing') phone += `<div class="field typed"><span class="n">${typed}</span><span class="go">${arrow}</span></div>`;
+    else if (s === 'typed') phone += `<button class="field typed" type="button" data-act="ask"><span class="n">${typed}</span><span class="go on next">${arrow}</span></button>`;
+    else if (s === 'asking') phone = center(`<div class="wait"></div><b>جارٍ سؤال ${ex.laptop}…</b><span class="ok" style="margin:0">في انتظار الموافقة</span>`);
+    else if (s === 'on') phone = picture('meet') + '<div class="end"><button type="button" data-act="stop">Disconnect</button></div>';
+    else if (s === 'no') phone = center(`<b>تم رفض الطلب.</b><span>لم تتم مشاركة أي شيء.</span><button class="again" type="button" data-act="restart">حاول مرة أخرى</button>`);
+    else phone = center('<b>انتهى الاتصال</b><button class="again" type="button" data-act="restart">ابدأ من جديد</button>');
+    let laptop = home(ex.laptop, ex.laptopNum, true);
+    if (s === 'asking') laptop += center(`<div class="dlg"><b>${ex.phone} يطلب الاتصال</b><span class="num" style="font-size:15px">${ex.phoneNum}</span><br>يريد رؤية هذا اللابتوب والتحكم فيه.<div class="pick"><button type="button" data-act="decline">Decline</button><button class="next" type="button" data-act="accept">Accept</button></div></div>`);
+    else if (s === 'on') laptop = picture('slice') + `<div class="sbar">${ex.phone} يرى هذه الشاشة <button class="next" type="button" data-act="stop">Stop</button></div>`;
+    scr.phone.innerHTML = phone;
+    scr.laptop.innerHTML = laptop;
+    ['phone', 'laptop'].forEach((d) => {
+      whoTag[d].textContent = ex.tags[d] + '';
+      whoTag[d].className = 'who' + (ex.me === d ? ' me' : '');
+    });
+    const at = { start: 0, typing: 0, typed: 0, asking: 1, no: 1, on: 2, ended: 3 }[s];
+    stepsList.innerHTML = ex.steps.map((t, i) => `<li class="${i < at ? 'done' : i === at ? 'now' : ''}">${t}</li>`).join('');
+    say.textContent = ex.say[s];
+  }
+  function restart() { clearInterval(typer); state = 'start'; typed = ''; draw(); }
+  demo.addEventListener('click', (e) => {
+    const mode = e.target.closest('[data-mode]');
+    if (mode) {
+      demo.querySelectorAll('[data-mode]').forEach((b) => b.setAttribute('aria-selected', String(b === mode)));
+      ex = examples[mode.dataset.mode];
+      restart();
+      return;
+    }
+    if (e.target.closest('[data-restart]')) { restart(); return; }
+    const act = e.target.closest('[data-act]');
+    if (!act) return;
+    const a = act.dataset.act;
+    if (a === 'type' && state === 'start') {
+      state = 'typing'; typed = ''; let i = 0;
+      typer = setInterval(() => {
+        typed = ex.laptopNum.slice(0, ++i);
+        if (i >= ex.laptopNum.length) { clearInterval(typer); state = 'typed'; }
+        draw();
+      }, 90);
+      draw();
+    } else if (a === 'ask' && state === 'typed') { state = 'asking'; draw(); }
+    else if (a === 'accept' && state === 'asking') { state = 'on'; draw(); }
+    else if (a === 'decline' && state === 'asking') { state = 'no'; draw(); }
+    else if (a === 'stop' && state === 'on') { state = 'ended'; draw(); }
+    else if (a === 'restart') restart();
+  });
+  draw();
 </script>
 </body>
 </html>
