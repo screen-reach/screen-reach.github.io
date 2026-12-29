@@ -55,13 +55,13 @@
       "applicationCategory": "UtilitiesApplication",
       "applicationSubCategory": "Remote desktop",
       "operatingSystem": "Android 9+, Android TV, Google TV, Windows 10, Windows 11",
-      "softwareVersion": "2.2",
+      "softwareVersion": "2.3",
       "url": "https://screen-reach.github.io/",
       "image": "https://screen-reach.github.io/icon.png",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "downloadUrl": "https://screen-reach.github.io/#download",
       "screenshot": ["https://screen-reach.github.io/shot-laptop.png", "https://screen-reach.github.io/shot-phone.png", "https://screen-reach.github.io/shot-tv.png"],
-      "featureList": ["Control a Windows laptop from an Android phone", "Show an Android phone on a laptop", "Works on the same Wi-Fi or over the internet", "Chat during the connection", "Copy and paste between devices", "Android TV and Google TV"],
+      "featureList": ["Control a Windows laptop from an Android phone", "Show an Android phone on a laptop", "Works on the same Wi-Fi or over the internet", "Chat during the connection", "Copy and paste between devices", "Send files both ways", "Hear the sound of the other device", "Choose between several screens", "Android TV and Google TV"],
       "publisher": { "@id": "https://screen-reach.github.io/#org" },
       "author": { "@type": "Organization", "name": "GHCcreation" }
     },
@@ -73,6 +73,7 @@
         { "@type": "Question", "name": "Does it work on a different Wi-Fi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works from anywhere with internet. On the same Wi-Fi it is fastest." } },
         { "@type": "Question", "name": "Is it safe?", "acceptedAnswer": { "@type": "Answer", "text": "Nobody can see or touch your device until you press Accept, the connection is encrypted, and you can stop at any moment." } },
         { "@type": "Question", "name": "What happens when someone asks to connect?", "acceptedAnswer": { "@type": "Answer", "text": "Your device shows who is asking, with their ten numbers, and waits for you. Press Accept to let them see your screen, or Decline, and nothing is shared. You can try it in the example above." } },
+        { "@type": "Question", "name": "Can I send files and hear the sound?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, since version 2.3. Files go both ways and the other person is asked before anything is saved. You also hear what the other device plays, never its microphone. On a phone this needs Android 10 or newer, and some apps don't share their sound. Both devices need version 2.3." } },
         { "@type": "Question", "name": "How do I get help?", "acceptedAnswer": { "@type": "Answer", "text": "Ask your question or tell us about a problem on our GitHub page. It's free; you need a GitHub account to write there." } }
       ]
     }
@@ -489,7 +490,7 @@
       <div><h3>Benefits</h3>
         <a href="#why">Free, with nothing locked</a><a href="#how">Sign in with Google, nothing to fill in</a><a href="#safe">You're always asked first</a><a href="#safe">Encrypted all the way</a></div>
       <div><h3>Features</h3>
-        <a href="#how">See and control the screen</a><a href="#uses">Type with a real keyboard</a><a href="#uses">Copy and paste across</a><a href="#uses">From another Wi-Fi too</a><a href="#uses">Chat while you share</a><a href="#uses">Fast, Normal or Sharp</a></div>
+        <a href="#how">See and control the screen</a><a href="#uses">Type with a real keyboard</a><a href="#uses">Copy and paste across</a><a href="#uses">Send photos and files</a><a href="#uses">Hear the other device</a><a href="#uses">From another Wi-Fi too</a><a href="#uses">Chat while you share</a><a href="#uses">Fast, Normal or Sharp</a></div>
       <div><h3>By need</h3>
         <a href="#uses">Show your phone on the laptop</a><a href="#uses">Use your laptop from the sofa</a><a href="#uses">Help someone far away</a><a href="#safe">Stop at any moment</a></div>
       <div class="feature"><h3>Get ScreenReach</h3><p>Free on Android and Windows. Put it on both devices.</p><a class="button dark" href="#download">See downloads</a></div>
@@ -571,6 +572,9 @@
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><rect x="15" y="22" width="18" height="13" rx="3" fill="#2d9cdb"/><path d="M19 22v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#2d9cdb" stroke-width="3"/></svg><h3>You're always asked first</h3><p>Nobody sees or touches your device until you press Accept.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M12 21a17 17 0 0 1 24 0M16 26a11 11 0 0 1 16 0M20 31a5 5 0 0 1 8 0" fill="none" stroke="#2d9cdb" stroke-width="3" stroke-linecap="round"/></svg><h3>Any Wi-Fi</h3><p>At home or far away, from anywhere with internet. The same Wi-Fi is fastest.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M14 17h20a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H23l-6 5v-5h-3a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3z" fill="#2d9cdb"/></svg><h3>Chat while you help</h3><p>Send messages during the connection, like in a video call.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M17 12h10l7 7v15a2 2 0 0 1-2 2H17a2 2 0 0 1-2-2V14a2 2 0 0 1 2-2z" fill="#2d9cdb"/><path d="M24 33v-9m-4 4 4-4 4 4" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Send photos and files</h3><p>From phone to laptop and back, any size. The other person taps Save first.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M13 20v8h5l7 6V14l-7 6z" fill="#2d9cdb"/><path d="M29 19a7 7 0 0 1 0 10M32.500 15a12 12 0 0 1 0 18" fill="none" stroke="#2d9cdb" stroke-width="3" stroke-linecap="round"/></svg><h3>Hear it too</h3><p>The other device's sound comes with the picture. Never its microphone.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><rect x="10" y="17" width="15" height="11" rx="2" fill="#2d9cdb"/><rect x="27" y="17" width="11" height="11" rx="2" fill="none" stroke="#2d9cdb" stroke-width="2.500"/><path d="M14 33h20" stroke="#2d9cdb" stroke-width="3" stroke-linecap="round"/></svg><h3>Laptops with two screens</h3><p>Pick which screen you want to see, and switch at any moment.</p></li>
     </ul>
   </section>
 
@@ -620,6 +624,9 @@
       <li><h3>Help someone far away</h3><p>They press Accept, and you see their screen from home, even on another Wi-Fi.</p></li>
       <li><h3>From another Wi-Fi too</h3><p>Type the ten numbers from anywhere with internet. Same Wi-Fi is fastest.</p></li>
       <li><h3>Chat while you share</h3><p>Send messages to each other during the connection, like in a video call.</p></li>
+      <li><h3>Send files without a cable</h3><p>Tap Send files, choose photos or documents, and they land in the Downloads folder of the other device.</p></li>
+      <li><h3>Watch with sound</h3><p>Hear the video or the music that plays on the other device. Some phone apps keep their sound to themselves.</p></li>
+      <li><h3>See the second screen</h3><p>If the laptop has more than one screen, choose the one you need.</p></li>
     </ul>
   </section>
 
@@ -655,6 +662,7 @@
       <details><summary>Does it work on a different Wi-Fi?</summary><p>Yes. It works from anywhere with internet. On the same Wi-Fi it is fastest.</p></details>
       <details><summary>Is it safe?</summary><p>Nobody can see or touch your device until you press Accept, the connection is encrypted, and you can stop at any moment.</p></details>
       <details><summary>What happens when someone asks to connect?</summary><p>Your device shows who is asking, with their ten numbers, and waits for you. Press Accept to let them see your screen, or Decline, and nothing is shared. You can try it in the example above.</p></details>
+      <details><summary>Can I send files and hear the sound?</summary><p>Yes, since version 2.3. Files go both ways and the other person is asked before anything is saved. You also hear what the other device plays, never its microphone. On a phone this needs Android 10 or newer, and some apps don't share their sound. Both devices need version 2.3.</p></details>
       <details><summary>How do I get help?</summary><p>Ask your question or tell us about a problem on our GitHub page. It's free; you need a GitHub account to write there.</p></details>
     </div>
   </section>
@@ -864,19 +872,19 @@
   const release = 'https://github.com/screen-reach/screen-reach.github.io/releases/latest/download/';
   const apps = {
     windows: {
-      file: online ? `${release}ScreenReach-Windows.exe` : '../App updates/ScreenReach-Laptop-2.2.exe',
-      label: 'Download for Windows', version: 'Version 2.2', size: '108 MB', needs: 'Windows 10 or 11',
+      file: online ? `${release}ScreenReach-Windows.exe` : '../App updates/ScreenReach-Laptop-2.3.exe',
+      label: 'Download for Windows', version: 'Version 2.3', size: '108 MB', needs: 'Windows 10 or 11',
       how: '<b>Windows may say "unknown publisher".</b> Press More info, then Run anyway. The first time, allow it on private networks.',
     },
     android: {
-      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.2.apk',
-      label: 'Download for Android', version: 'Version 2.2', size: '27 MB', needs: 'Android 9 or newer',
+      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.3.apk',
+      label: 'Download for Android', version: 'Version 2.3', size: '27 MB', needs: 'Android 9 or newer',
       how: '<b>Open the file when it has downloaded.</b> If Android asks, allow installing apps from your browser. With this version others can see your phone, but not control it; you can still control other devices from it. Had an older ScreenReach from this site? Uninstall it first.',
     },
     // Android TV / Google TV: the same file as the phone; on a TV the app changes its look for the remote.
     tv: {
-      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.2.apk',
-      label: 'Download for TV', version: 'Version 2.2', size: '27 MB', needs: 'Android TV or Google TV',
+      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.3.apk',
+      label: 'Download for TV', version: 'Version 2.3', size: '27 MB', needs: 'Android TV or Google TV',
       how: '<b>The same app as for phones: on a TV it works with the remote.</b> Easiest way: on the TV, get the free Downloader app from the Play Store, open it and type screen-reach.github.io, then pick TV here and download. If the TV asks, allow installing apps from Downloader. Others can see the TV\'s screen, and you can use your other devices from the TV.',
     },
   };
