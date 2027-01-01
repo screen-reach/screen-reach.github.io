@@ -28,56 +28,154 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://screen-reach.github.io/#website",
+   "name": "ScreenReach",
+   "alternateName": [
+    "Screen Reach",
+    "ScreenReach app",
+    "ScreenReach remote control"
+   ],
+   "url": "https://screen-reach.github.io/",
+   "publisher": {
+    "@id": "https://screen-reach.github.io/#org"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://screen-reach.github.io/#org",
+   "name": "GHCcreation",
+   "url": "https://screen-reach.github.io/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://screen-reach.github.io/icon.png",
+    "width": 192,
+    "height": 192
+   },
+   "description": "GHCcreation makes ScreenReach, a free remote control app for Android, Windows and Android TV."
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://screen-reach.github.io/#app",
+   "name": "ScreenReach",
+   "alternateName": "Screen Reach",
+   "description": "Free remote control app: control your laptop from your phone, or see your phone on your laptop.",
+   "applicationCategory": "UtilitiesApplication",
+   "applicationSubCategory": "Remote desktop",
+   "operatingSystem": "Android 9+, Android TV, Google TV, Windows 10, Windows 11",
+   "url": "https://screen-reach.github.io/",
+   "image": "https://screen-reach.github.io/icon.png",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "downloadUrl": "https://screen-reach.github.io/#download",
+   "screenshot": [
+    "https://screen-reach.github.io/shot-laptop.png",
+    "https://screen-reach.github.io/shot-phone.png",
+    "https://screen-reach.github.io/shot-tv.png"
+   ],
+   "featureList": [
+    "Control a Windows laptop from an Android phone",
+    "Show an Android phone on a laptop",
+    "Works on the same Wi-Fi or over the internet",
+    "Chat during the connection",
+    "Copy and paste between devices",
+    "Send files both ways",
+    "Hear the sound of the other device",
+    "Choose between several screens",
+    "Android TV and Google TV"
+   ],
+   "publisher": {
+    "@id": "https://screen-reach.github.io/#org"
+   },
+   "author": {
+    "@id": "https://screen-reach.github.io/#org"
+   },
+   "dateModified": "2027-01-01"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
     {
-      "@type": "WebSite",
-      "@id": "https://screen-reach.github.io/#website",
-      "name": "ScreenReach",
-      "alternateName": ["Screen Reach", "ScreenReach app", "ScreenReach remote control"],
-      "url": "https://screen-reach.github.io/",
-      "publisher": { "@id": "https://screen-reach.github.io/#org" }
+     "@type": "Question",
+     "name": "Is ScreenReach free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. ScreenReach is free, with every feature included and no ads. You only sign in with your Google account to let others connect to your device."
+     }
     },
     {
-      "@type": "Organization",
-      "@id": "https://screen-reach.github.io/#org",
-      "name": "ScreenReach by GHCcreation",
-      "url": "https://screen-reach.github.io/",
-      "logo": "https://screen-reach.github.io/icon.png",
-      "sameAs": ["https://github.com/screen-reach"]
+     "@type": "Question",
+     "name": "Can I control my laptop from my phone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Put ScreenReach on your Android phone and your Windows laptop, type the laptop's ten numbers on the phone, and press Accept on the laptop. Your finger moves the mouse and you can type with the phone's keyboard."
+     }
     },
     {
-      "@type": "SoftwareApplication",
-      "@id": "https://screen-reach.github.io/#app",
-      "name": "ScreenReach",
-      "alternateName": "Screen Reach",
-      "description": "Free remote control app: control your laptop from your phone, or see your phone on your laptop.",
-      "applicationCategory": "UtilitiesApplication",
-      "applicationSubCategory": "Remote desktop",
-      "operatingSystem": "Android 9+, Android TV, Google TV, Windows 10, Windows 11",
-      "softwareVersion": "2.3",
-      "url": "https://screen-reach.github.io/",
-      "image": "https://screen-reach.github.io/icon.png",
-      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "downloadUrl": "https://screen-reach.github.io/#download",
-      "screenshot": ["https://screen-reach.github.io/shot-laptop.png", "https://screen-reach.github.io/shot-phone.png", "https://screen-reach.github.io/shot-tv.png"],
-      "featureList": ["Control a Windows laptop from an Android phone", "Show an Android phone on a laptop", "Works on the same Wi-Fi or over the internet", "Chat during the connection", "Copy and paste between devices", "Send files both ways", "Hear the sound of the other device", "Choose between several screens", "Android TV and Google TV"],
-      "publisher": { "@id": "https://screen-reach.github.io/#org" },
-      "author": { "@type": "Organization", "name": "GHCcreation" }
+     "@type": "Question",
+     "name": "Can others control my phone?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. With the ScreenReach version from this website, others can see your Android phone or TV, but only a Windows laptop can be controlled."
+     }
     },
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        { "@type": "Question", "name": "Is ScreenReach free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every feature is free, with no ads. You only sign in with your Google account to let others connect to your device." } },
-        { "@type": "Question", "name": "Can I control my laptop from my phone?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Put ScreenReach on your Android phone and your Windows laptop, type the laptop's ten numbers on the phone, and press Accept on the laptop. Your finger moves the mouse and you can type with the phone's keyboard." } },
-        { "@type": "Question", "name": "Does it work on a different Wi-Fi?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works from anywhere with internet. On the same Wi-Fi it is fastest." } },
-        { "@type": "Question", "name": "Is it safe?", "acceptedAnswer": { "@type": "Answer", "text": "Nobody can see or touch your device until you press Accept, the connection is encrypted, and you can stop at any moment." } },
-        { "@type": "Question", "name": "What happens when someone asks to connect?", "acceptedAnswer": { "@type": "Answer", "text": "Your device shows who is asking, with their ten numbers, and waits for you. Press Accept to let them see your screen, or Decline, and nothing is shared. You can try it in the example above." } },
-        { "@type": "Question", "name": "Can I send files and hear the sound?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, since version 2.3. Files go both ways and the other person is asked before anything is saved. You also hear what the other device plays, never its microphone. On a phone this needs Android 10 or newer, and some apps don't share their sound. Both devices need version 2.3." } },
-        { "@type": "Question", "name": "How do I get help?", "acceptedAnswer": { "@type": "Answer", "text": "Ask your question or tell us about a problem on our GitHub page. It's free; you need a GitHub account to write there." } }
-      ]
+     "@type": "Question",
+     "name": "Does it work on a different Wi-Fi?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. ScreenReach connects two devices on different Wi-Fi networks, as long as both have internet. The same Wi-Fi is fastest."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is it safe?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nobody can see or touch your device until you press Accept. On a laptop you can choose to always allow a device you trust, and then it isn't asked again. The connection is encrypted, and you can stop it at any moment."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What happens when someone asks to connect?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your device shows who is asking, with their ten numbers, and waits for you. Press Accept to let them see your screen, or Decline, and nothing is shared. You can try it in the example above."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I send files and hear the sound?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, since version 2.3. Files go both ways and the other person is asked before anything is saved. You also hear what the other device plays, never its microphone. On a phone this needs Android 10 or newer, and some apps don't share their sound. Both devices need version 2.3."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work on iPhone or Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not yet. ScreenReach works on Android, Android TV, Google TV, Windows 10 and Windows 11."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I get help?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ask your question or tell us about a problem on our GitHub page. It's free; you need a GitHub account to write there."
+     }
     }
-  ]
+   ]
+  }
+ ]
 }
 </script>
 <script>
@@ -104,7 +202,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap" media="print" onload="this.media='all'">
 <style>
   :root {
     color-scheme: light; --blue: #2d9cdb; --ink: #0c1a24; --sun: #ffcf4a;
@@ -165,7 +263,7 @@
   .menu-open[aria-expanded="true"] svg { transform: rotate(180deg); }
   .menu { position: absolute; top: 100%; left: 0; right: 0; z-index: 10; background: var(--card); color: var(--text); border: 1px solid var(--card-line); border-radius: 22px; box-shadow: 0 30px 60px -20px #0c1a2466; padding: 32px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .18s, transform .18s, visibility 0s .18s; }
   .menu.open { opacity: 1; visibility: visible; transform: none; transition: opacity .18s, transform .18s; }
-  .menu h3 { font-size: 15px; color: var(--blue); padding-bottom: 12px; margin-bottom: 10px; border-bottom: 1px solid var(--card-line); }
+  .menu .mh { display: block; font-weight: 800; line-height: 1.25; font-size: 15px; color: var(--blue); padding-bottom: 12px; margin-bottom: 10px; border-bottom: 1px solid var(--card-line); }
   .menu a { display: block; text-decoration: none; padding: 7px 0; font-weight: 400; }
   .menu a:hover { color: var(--blue); text-decoration: none; }
   .menu .feature { background: var(--mist); border-radius: 16px; padding: 18px; display: grid; align-content: start; gap: 8px; }
@@ -487,19 +585,19 @@
       </button>
     </nav>
     <div class="menu" id="menu">
-      <div><h3>Benefits</h3>
-        <a href="#why">Free, with nothing locked</a><a href="#how">Sign in with Google, nothing to fill in</a><a href="#safe">You're always asked first</a><a href="#safe">Encrypted all the way</a></div>
-      <div><h3>Features</h3>
+      <div><b class="mh">Benefits</b>
+        <a href="#why">Free, every feature included</a><a href="#how">Sign in with Google, nothing to fill in</a><a href="#safe">You're asked first</a><a href="#safe">Encrypted all the way</a></div>
+      <div><b class="mh">Features</b>
         <a href="#how">See and control the screen</a><a href="#uses">Type with a real keyboard</a><a href="#uses">Copy and paste across</a><a href="#uses">Send photos and files</a><a href="#uses">Hear the other device</a><a href="#uses">From another Wi-Fi too</a><a href="#uses">Chat while you share</a><a href="#uses">Fast, Normal or Sharp</a></div>
-      <div><h3>By need</h3>
+      <div><b class="mh">By need</b>
         <a href="#uses">Show your phone on the laptop</a><a href="#uses">Use your laptop from the sofa</a><a href="#uses">Help someone far away</a><a href="#safe">Stop at any moment</a></div>
-      <div class="feature"><h3>Get ScreenReach</h3><p>Free on Android and Windows. Put it on both devices.</p><a class="button dark" href="#download">See downloads</a></div>
+      <div class="feature"><b class="mh">Get ScreenReach</b><p>Free on Android and Windows. Put it on both devices.</p><a class="button dark" href="#download">See downloads</a></div>
     </div>
   </header>
   <div class="hero">
     <div>
-      <h1><span class="brand">ScreenReach</span>Your laptop, on your phone.<span class="line2">Your phone, in your hands.</span></h1>
-      <p><b>ScreenReach</b> is a free remote control app for Android, Windows and Android TV. See your laptop's screen and use it from your phone, wherever you are. It works the other way round too: your phone, on your laptop. Free, with nothing locked.</p>
+      <h1><span class="brand">ScreenReach</span> Your laptop, on your phone. <span class="line2">Your phone, in your hands.</span></h1>
+      <p><b>ScreenReach</b> is a free remote control app for Android, Windows and Android TV. See your laptop's screen and use it from your phone, wherever you are. It works the other way round too: your phone, on your laptop. Free, with every feature included.</p>
       <div class="buttons">
         <a class="button dark" data-get="android" download><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M12 30a16 16 0 0 1 32 0z" fill="currentColor"/><path d="m16 15-4-6m28 6 4-6" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/><rect x="12" y="33" width="32" height="14" rx="4" fill="currentColor" opacity=".55"/></svg><span>Get it for Android<small>Android 9 or newer</small></span></a>
         <a class="button" data-get="windows" download><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 11.5 24 9v17H6zM27 8.6 50 5.5V26H27zM6 29h18v17L6 43.5zM27 29h23v20.5L27 46.4z" fill="currentColor"/></svg><span>Get it for Windows<small>Windows 10 or 11</small></span></a>
@@ -566,10 +664,10 @@
     <h2>Why ScreenReach?</h2>
     <p>One small app on your phone and your laptop. No long codes, no settings to learn.</p>
     <ul class="cards">
-      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M15 25l6 6 12-14" fill="none" stroke="#2d9cdb" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Free, with nothing locked</h3><p>Every feature is free. No ads, no trial that runs out.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M15 25l6 6 12-14" fill="none" stroke="#2d9cdb" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Free, every feature included</h3><p>No ads and nothing to buy.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M14 20h18l-5-5M34 28H16l5 5" fill="none" stroke="#2d9cdb" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Both ways</h3><p>Use your laptop from your phone, or show your phone on your laptop's big screen.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><text x="24" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="#2d9cdb">123</text></svg><h3>Just ten numbers</h3><p>Every device has its own ten numbers. On the same Wi-Fi, it's already in the list.</p></li>
-      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><rect x="15" y="22" width="18" height="13" rx="3" fill="#2d9cdb"/><path d="M19 22v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#2d9cdb" stroke-width="3"/></svg><h3>You're always asked first</h3><p>Nobody sees or touches your device until you press Accept.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><rect x="15" y="22" width="18" height="13" rx="3" fill="#2d9cdb"/><path d="M19 22v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#2d9cdb" stroke-width="3"/></svg><h3>You're asked first</h3><p>Nobody sees or touches your device until you press Accept, unless you chose to always allow theirs on your laptop.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M12 21a17 17 0 0 1 24 0M16 26a11 11 0 0 1 16 0M20 31a5 5 0 0 1 8 0" fill="none" stroke="#2d9cdb" stroke-width="3" stroke-linecap="round"/></svg><h3>Any Wi-Fi</h3><p>At home or far away, from anywhere with internet. The same Wi-Fi is fastest.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M14 17h20a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H23l-6 5v-5h-3a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3z" fill="#2d9cdb"/></svg><h3>Chat while you help</h3><p>Send messages during the connection, like in a video call.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M17 12h10l7 7v15a2 2 0 0 1-2 2H17a2 2 0 0 1-2-2V14a2 2 0 0 1 2-2z" fill="#2d9cdb"/><path d="M24 33v-9m-4 4 4-4 4 4" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Send photos and files</h3><p>From phone to laptop and back, any size. The other person taps Save first.</p></li>
@@ -644,8 +742,8 @@
     <div class="bar" aria-hidden="true">My phone sees this screen <i>Stop</i></div>
     <h2>You decide who gets in</h2>
     <ul>
-      <li><h3>Nothing before Accept</h3><p>Nobody can see or touch your device until you say yes.</p></li>
-      <li><h3>Encrypted all the way</h3><p>Your screen and your typing are encrypted from one device to the other. On another Wi-Fi they pass our relay still encrypted, so the relay can't read them either.</p></li>
+      <li><h3>Nothing before Accept</h3><p>Nobody can see or touch your device until you say yes. On a laptop you can choose to always allow a device you trust.</p></li>
+      <li><h3>Encrypted all the way</h3><p>Your screen and your typing are encrypted from one device to the other. On another Wi-Fi they pass our relay still encrypted, so the relay can't read them either. Both devices show the same security code, so you can check that nobody is in between.</p></li>
       <li><h3>Stop is always there</h3><p>While someone is connected you can see it, and end it at once.</p></li>
       <li><h3>The right device, every time</h3><p>Each device has its own secret key behind its ten numbers. If the device that answers isn't the one you typed, ScreenReach stops.</p></li>
       <li><h3>Your screen isn't recorded</h3><p>It goes straight to the other device and isn't kept on any server.</p></li>
@@ -657,12 +755,14 @@
   <section class="band faq" id="faq">
     <h2>Questions people ask</h2>
     <div class="qs">
-      <details><summary>Is ScreenReach free?</summary><p>Yes. Every feature is free, with no ads. You only sign in with your Google account to let others connect to your device.</p></details>
+      <details><summary>Is ScreenReach free?</summary><p>Yes. ScreenReach is free, with every feature included and no ads. You only sign in with your Google account to let others connect to your device.</p></details>
       <details><summary>Can I control my laptop from my phone?</summary><p>Yes. Put ScreenReach on your Android phone and your Windows laptop, type the laptop's ten numbers on the phone, and press Accept on the laptop. Your finger moves the mouse and you can type with the phone's keyboard.</p></details>
-      <details><summary>Does it work on a different Wi-Fi?</summary><p>Yes. It works from anywhere with internet. On the same Wi-Fi it is fastest.</p></details>
-      <details><summary>Is it safe?</summary><p>Nobody can see or touch your device until you press Accept, the connection is encrypted, and you can stop at any moment.</p></details>
+      <details><summary>Can others control my phone?</summary><p>No. With the ScreenReach version from this website, others can see your Android phone or TV, but only a Windows laptop can be controlled.</p></details>
+      <details><summary>Does it work on a different Wi-Fi?</summary><p>Yes. ScreenReach connects two devices on different Wi-Fi networks, as long as both have internet. The same Wi-Fi is fastest.</p></details>
+      <details><summary>Is it safe?</summary><p>Nobody can see or touch your device until you press Accept. On a laptop you can choose to always allow a device you trust, and then it isn't asked again. The connection is encrypted, and you can stop it at any moment.</p></details>
       <details><summary>What happens when someone asks to connect?</summary><p>Your device shows who is asking, with their ten numbers, and waits for you. Press Accept to let them see your screen, or Decline, and nothing is shared. You can try it in the example above.</p></details>
       <details><summary>Can I send files and hear the sound?</summary><p>Yes, since version 2.3. Files go both ways and the other person is asked before anything is saved. You also hear what the other device plays, never its microphone. On a phone this needs Android 10 or newer, and some apps don't share their sound. Both devices need version 2.3.</p></details>
+      <details><summary>Does it work on iPhone or Mac?</summary><p>Not yet. ScreenReach works on Android, Android TV, Google TV, Windows 10 and Windows 11.</p></details>
       <details><summary>How do I get help?</summary><p>Ask your question or tell us about a problem on our GitHub page. It's free; you need a GitHub account to write there.</p></details>
     </div>
   </section>
@@ -708,7 +808,7 @@
     <p class="later">Mac, iPhone and Linux: not yet.</p>
   </section>
 </main>
-<footer class="band"><span>ScreenReach by GHCcreation: free remote control for Android, Windows and Android TV</span><a href="#guides">Guides</a><a href="#help">Help</a><a href="privacy.html">Privacy</a><a href="arabic.html" lang="ar" hreflang="ar">العربية</a><a href="#">Back to top</a></footer>
+<footer class="band"><span>ScreenReach by GHCcreation: free remote control for Android, Windows and Android TV</span><span>Updated 1 January 2027</span><a href="#guides">Guides</a><a href="#help">Help</a><a href="privacy.html">Privacy</a><a href="arabic.html" lang="ar" hreflang="ar">العربية</a><a href="#">Back to top</a></footer>
 
 <!-- Your account: filled in by the sign-in script at the end -->
 <div class="sheet" id="account" hidden>
@@ -758,7 +858,7 @@
         typed: 'Now tap the blue arrow to connect.',
         asking: 'Sami’s laptop shows who is asking. Be Sami for a moment: press Accept or Decline.',
         on: 'You see Sami’s laptop and can use it from your phone. Sami can press Stop at any moment, and you can press Disconnect.',
-        no: 'Sami said no, so nothing was shared. That’s how it always works: no Accept, no connection.',
+        no: 'Sami said no, so nothing was shared. No Accept, no connection.',
         ended: 'The connection has ended. Now try the other example: someone asks to connect to you.',
       },
     },
@@ -874,7 +974,7 @@
     windows: {
       file: online ? `${release}ScreenReach-Windows.exe` : '../App updates/ScreenReach-Laptop-2.3.exe',
       label: 'Download for Windows', version: 'Version 2.3', size: '108 MB', needs: 'Windows 10 or 11',
-      how: '<b>Windows may say "unknown publisher".</b> Press More info, then Run anyway. The first time, allow it on private networks.',
+      how: '<b>Windows may say "unknown publisher", because the app is not code-signed yet.</b> If you got the file from this website, press More info, then Run anyway. The first time, allow it on private networks.',
     },
     android: {
       file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.3.apk',
