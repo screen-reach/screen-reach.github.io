@@ -1,0 +1,28 @@
+# ScreenReach
+
+> Free remote control app by GHCcreation for Android, Windows and Android TV. Control a Windows laptop from an Android phone or TV, or see an Android phone or TV on another device.
+
+- Works on Android 9 or newer, Android TV, Google TV, Windows 10 and Windows 11. Not on iPhone, Mac or Linux yet.
+- Windows laptops can be seen and controlled. With the version from the website, phones and TVs can be seen, not controlled.
+- Each device has its own ten numbers. Type them on the other device, then press Accept on the device that will be seen. A laptop can be set to always allow a device its owner trusts.
+- Works on the same Wi-Fi or over the internet. The connection is encrypted from one device to the other.
+- Every feature is included, with no ads. Each account's devices can be seen by others for 3.5 hours a week, and the time starts again every Monday.
+- Letting others connect needs a Google sign-in.
+
+## Pages
+
+- [Home and downloads](https://screen-reach.github.io/): what it does, safety, questions
+- [Control your laptop from your phone](https://screen-reach.github.io/control-laptop-from-phone.html)
+- [Show your phone on your laptop](https://screen-reach.github.io/show-phone-on-laptop.html)
+- [Help someone far away](https://screen-reach.github.io/help-someone-remotely.html)
+- [Use your laptop on your TV](https://screen-reach.github.io/android-tv-remote-desktop.html)
+- [Privacy](https://screen-reach.github.io/privacy.html): what is kept and how to delete it
+
+## Arabic
+
+- [ScreenReach بالعربي](https://screen-reach.github.io/arabic.html)
+- [التحكم في اللابتوب من الموبايل](https://screen-reach.github.io/ar.html)
+- [اعرض موبايلك على اللابتوب](https://screen-reach.github.io/ar-show-phone.html)
+- [ساعد شخصًا بعيدًا عنك](https://screen-reach.github.io/ar-help.html)
+- [استخدم اللابتوب على التلفزيون](https://screen-reach.github.io/ar-tv.html)
+- [الخصوصية](https://screen-reach.github.io/ar-privacy.html)
