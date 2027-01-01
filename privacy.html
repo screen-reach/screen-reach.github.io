@@ -6,6 +6,12 @@
 <title>Privacy – ScreenReach</title>
 <meta name="description" content="What ScreenReach keeps when you sign in, and what it never sees.">
 <link rel="icon" href="icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ScreenReach">
+<meta property="og:title" content="Privacy – ScreenReach">
+<meta property="og:description" content="What ScreenReach keeps when you sign in, and what it never sees.">
+<meta property="og:url" content="https://screen-reach.github.io/privacy.html">
+<meta property="og:image" content="https://screen-reach.github.io/share.png">
 <link rel="canonical" href="https://screen-reach.github.io/privacy.html">
 <link rel="alternate" hreflang="en" href="https://screen-reach.github.io/privacy.html">
 <link rel="alternate" hreflang="ar" href="https://screen-reach.github.io/ar-privacy.html">
@@ -15,7 +21,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;800&display=swap" media="print" onload="this.media='all'">
 <style>
   :root { --blue: #2d9cdb; --ink: #0c1a24; --page: #fff; --text: #0c1a24; --soft: #4c5d69; --mist: #eaf5fc; --top: #2d9cdb; }
   :root.night { --page: #0b151c; --text: #e6eff5; --soft: #9fb3c1; --mist: #122330; --top: #0f2433; }
@@ -40,7 +46,7 @@
 <div class="top"><a href="./"><img src="icon.png" alt="">ScreenReach</a></div>
 <main>
   <h1>Privacy</h1>
-  <p>ScreenReach is a free app by GHCcreation for seeing and controlling another phone or laptop. This page says what it keeps about you. Last changed: 18 December 2026.</p>
+  <p>ScreenReach is a free app by GHCcreation for seeing another phone, TV or laptop, and for controlling a Windows laptop. This page says what it keeps about you. Last changed: 1 January 2027.</p>
   <p><a href="ar-privacy.html" lang="ar" hreflang="ar">هذه الصفحة بالعربي</a></p>
 
   <div class="box"><p><b>Your screen, its sound, your typing, your chat and the files you send are never kept or seen by us.</b> They go encrypted from one device straight to the other. When the two devices are on different Wi-Fi, they pass through our relay, which can't read them.</p></div>
@@ -51,16 +57,24 @@
     <li><b>Your email address and a Google account number</b>, so the app knows it is you.</li>
     <li><b>How many minutes you were seen by others this week</b>, because the free time is 3.5 hours a week. It starts again every Monday.</li>
   </ul>
-  <p>We don't keep your name, your photo, your contacts or anything else from your Google account, and we never sell or share anything.</p>
+  <p>Google Firebase's sign-in record can also hold the name and photo of your Google account. ScreenReach doesn't use them. We don't get your contacts, emails or files, and we never sell anything.</p>
+
+  <h2>Our relay</h2>
+  <p>The relay helps two devices find each other and passes on the encrypted connection when they are on different Wi-Fi. It runs on Cloudflare. It keeps:</p>
+  <ul>
+    <li><b>For each device:</b> its ten numbers, a fingerprint of its key, and how much time it used.</li>
+    <li><b>For each account:</b> the Google account number and the minutes used in the last week it was used.</li>
+    <li><b>When you sign in on a laptop:</b> your email address and a sign-in key, so the laptop app can pick them up. They are given once and deleted after at most 10 minutes.</li>
+  </ul>
 
   <h2>On your device</h2>
   <p>The app keeps its settings, the devices you connected to recently, and your sign-in on your own device.</p>
 
   <h2>This website</h2>
-  <p>The website counts visits with GoatCounter, which uses no cookies and doesn't follow you to other sites.</p>
+  <p>The website counts visits with GoatCounter, which uses no cookies and doesn't follow you to other sites. GitHub hosts the website and the downloads, and Google supplies the letters (fonts) and the sign-in. Like every website, these services can see your internet address (IP).</p>
 
   <h2>Deleting your account</h2>
-  <p>Open <a href="./">the website</a>, press <b>Account</b>, then <b>Delete my account</b>. Your email address is removed. The number of minutes you used this week stays, without your email, until the week is over, so that deleting doesn't give new free time.</p>
+  <p>Open <a href="./">the website</a>, press <b>Account</b>, then <b>Delete my account</b>. Your sign-in record, with your email address, is removed. The minutes you used stay at the relay with your Google account number, without your email, so that deleting doesn't give new free time. They are not deleted automatically.</p>
 </main>
 </body>
 </html>
