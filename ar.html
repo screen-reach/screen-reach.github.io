@@ -31,12 +31,10 @@
    "inLanguage": "ar",
    "image": "https://screen-reach.github.io/share.png",
    "datePublished": "2026-12-28",
-   "dateModified": "2026-12-28",
+   "dateModified": "2027-01-01",
    "mainEntityOfPage": "https://screen-reach.github.io/ar.html",
    "author": {
-    "@type": "Organization",
-    "name": "GHCcreation",
-    "url": "https://screen-reach.github.io/"
+    "@id": "https://screen-reach.github.io/#org"
    },
    "publisher": {
     "@id": "https://screen-reach.github.io/#org"
@@ -71,7 +69,7 @@
      "name": "هل البرنامج مجاني؟",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "نعم، كل المميزات مجانية وبدون إعلانات. لكل حساب 3.5 ساعة في الأسبوع لعرض أجهزته للآخرين، وتبدأ من جديد كل يوم اثنين."
+      "text": "نعم. ScreenReach مجاني بكل مميزاته وبدون إعلانات. يقدر الآخرون أن يروا أجهزة كل حساب 3.5 ساعة في الأسبوع، ويبدأ الوقت من جديد كل يوم اثنين."
      }
     },
     {
@@ -79,7 +77,7 @@
      "name": "هل يجب أن يكون الجهازان على نفس الواي فاي؟",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "لا، يعمل من أي مكان فيه إنترنت، لكن نفس الواي فاي أسرع."
+      "text": "لا. ScreenReach يوصل جهازين على شبكتي واي فاي مختلفتين، بشرط أن يكون عند كل منهما إنترنت. ونفس الواي فاي هو الأسرع."
      }
     },
     {
@@ -87,10 +85,42 @@
      "name": "هل يعمل على الآيفون؟",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "ليس بعد. البرنامج متاح لأندرويد وويندوز و Android TV."
+      "text": "ليس بعد. ScreenReach متاح لأندرويد وويندوز و Android TV و Google TV."
      }
     }
    ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://screen-reach.github.io/#org",
+   "name": "GHCcreation",
+   "url": "https://screen-reach.github.io/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://screen-reach.github.io/icon.png",
+    "width": 192,
+    "height": 192
+   },
+   "description": "GHCcreation makes ScreenReach, a free remote control app for Android, Windows and Android TV."
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://screen-reach.github.io/#app",
+   "name": "ScreenReach",
+   "url": "https://screen-reach.github.io/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Android 9+, Android TV, Google TV, Windows 10, Windows 11",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@id": "https://screen-reach.github.io/#org"
+   },
+   "publisher": {
+    "@id": "https://screen-reach.github.io/#org"
+   }
   }
  ]
 }
@@ -100,7 +130,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="guide.css">
 <script data-goatcounter="https://screenreach.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -114,7 +144,7 @@
 <h2>ماذا تحتاج؟</h2>
 <ul><li>موبايل أندرويد 9 أو أحدث</li><li>لابتوب أو كمبيوتر بنظام ويندوز 10 أو 11</li><li>إنترنت، أو أن يكون الجهازان على نفس الواي فاي</li></ul>
 <h2>طريقة التشغيل في 4 خطوات</h2>
-<ol><li><b>ثبّت ScreenReach على الجهازين</b> من <a href="arabic.html#download">صفحة التحميل</a>. لو ظهر في ويندوز "unknown publisher" اضغط More info ثم Run anyway.</li>
+<ol><li><b>ثبّت ScreenReach على الجهازين</b> من <a href="arabic.html#download">صفحة التحميل</a>. قد يظهر في ويندوز "unknown publisher" لأن البرنامج ليس موقّعًا رقميًا بعد. لو حمّلت الملف من هذا الموقع، اضغط More info ثم Run anyway.</li>
 <li><b>سجّل الدخول على اللابتوب</b> بحساب جوجل. سيظهر رقم اللابتوب المكوّن من عشرة أرقام.</li>
 <li><b>اكتب الأرقام العشرة على الموبايل.</b> على نفس الواي فاي ستجد اللابتوب في القائمة مباشرة.</li>
 <li><b>اضغط قبول (Accept) على اللابتوب</b> وستفتح شاشته على موبايلك.</li></ol>
@@ -122,15 +152,16 @@
 <h2>ماذا تقدر أن تفعل؟</h2>
 <ul><li>تحريك الماوس بإصبعك والكتابة بكيبورد الموبايل</li><li>نسخ النص من جهاز ولصقه على الآخر</li><li>عرض شاشة الموبايل على اللابتوب</li><li>مساعدة أهلك أو أصحابك من بعيد مع الدردشة أثناء الاتصال</li></ul>
 <h2>هل هو آمن؟</h2>
-<p>لا أحد يرى جهازك قبل أن تضغط قبول، والاتصال مشفّر، وتقدر توقفه في أي لحظة. لا تقبل إلا الأشخاص الذين تعرفهم.</p>
+<p>لا أحد يرى جهازك قبل أن تضغط قبول، إلا إذا اخترت على اللابتوب السماح دائمًا لجهاز تثق به. والاتصال مشفّر، وتقدر توقفه في أي لحظة. لا تقبل إلا الأشخاص الذين تعرفهم.</p>
 <div class="box"><p><b>ملاحظة:</b> يفتح البرنامج بالإنجليزية أول مرة. لتغيير اللغة افتح الإعدادات (Settings) واختر العربية. ومع نسخة الموقع يمكن للآخرين رؤية موبايلك فقط، وليس التحكم فيه.</p></div>
 <h2>أسئلة شائعة</h2>
-<h3>هل البرنامج مجاني؟</h3><p>نعم، كل المميزات مجانية وبدون إعلانات. لكل حساب 3.5 ساعة في الأسبوع لعرض أجهزته للآخرين، وتبدأ من جديد كل يوم اثنين.</p>
-<h3>هل يجب أن يكون الجهازان على نفس الواي فاي؟</h3><p>لا، يعمل من أي مكان فيه إنترنت، لكن نفس الواي فاي أسرع.</p>
-<h3>هل يعمل على الآيفون؟</h3><p>ليس بعد. البرنامج متاح لأندرويد وويندوز و Android TV.</p>
+<h3>هل البرنامج مجاني؟</h3><p>نعم. ScreenReach مجاني بكل مميزاته وبدون إعلانات. يقدر الآخرون أن يروا أجهزة كل حساب 3.5 ساعة في الأسبوع، ويبدأ الوقت من جديد كل يوم اثنين.</p>
+<h3>هل يجب أن يكون الجهازان على نفس الواي فاي؟</h3><p>لا. ScreenReach يوصل جهازين على شبكتي واي فاي مختلفتين، بشرط أن يكون عند كل منهما إنترنت. ونفس الواي فاي هو الأسرع.</p>
+<h3>هل يعمل على الآيفون؟</h3><p>ليس بعد. ScreenReach متاح لأندرويد وويندوز و Android TV و Google TV.</p>
 <h2>شروحات أخرى</h2>
 <ul><li><a href="ar-show-phone.html">اعرض موبايلك على اللابتوب</a></li><li><a href="ar-help.html">ساعد شخصًا بعيدًا عنك</a></li><li><a href="ar-tv.html">استخدم اللابتوب على التلفزيون</a></li></ul>
 <a class="go" href="arabic.html#download">حمّل ScreenReach مجانًا</a>
+<p class="crumbs">آخر تحديث: 1 يناير 2027</p>
 </main>
 <footer>ScreenReach من GHCcreation: تحكم عن بعد مجاني لأندرويد وويندوز و Android TV<br><a href="arabic.html">الرئيسية</a><a href="ar-privacy.html">الخصوصية</a></footer>
 </body>
