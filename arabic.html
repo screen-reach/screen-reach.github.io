@@ -45,6 +45,47 @@
    }
   },
   {
+   "@type": "WebSite",
+   "@id": "https://screen-reach.github.io/#website",
+   "name": "ScreenReach",
+   "url": "https://screen-reach.github.io/",
+   "publisher": {
+    "@id": "https://screen-reach.github.io/#org"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://screen-reach.github.io/#org",
+   "name": "GHCcreation",
+   "url": "https://screen-reach.github.io/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://screen-reach.github.io/icon.png",
+    "width": 192,
+    "height": 192
+   },
+   "description": "GHCcreation makes ScreenReach, a free remote control app for Android, Windows and Android TV."
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://screen-reach.github.io/#app",
+   "name": "ScreenReach",
+   "url": "https://screen-reach.github.io/",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Android 9+, Android TV, Google TV, Windows 10, Windows 11",
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "author": {
+    "@id": "https://screen-reach.github.io/#org"
+   },
+   "publisher": {
+    "@id": "https://screen-reach.github.io/#org"
+   }
+  },
+  {
    "@type": "FAQPage",
    "inLanguage": "ar",
    "mainEntity": [
@@ -53,7 +94,7 @@
      "name": "هل ScreenReach مجاني؟",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "نعم. كل المميزات مجانية وبدون إعلانات. تحتاج فقط لتسجيل الدخول بحساب جوجل حتى يستطيع الآخرون الاتصال بجهازك."
+      "text": "نعم. ScreenReach مجاني بكل مميزاته وبدون إعلانات. تحتاج فقط لتسجيل الدخول بحساب جوجل حتى يستطيع الآخرون الاتصال بجهازك."
      }
     },
     {
@@ -66,10 +107,18 @@
     },
     {
      "@type": "Question",
+     "name": "هل يقدر الآخرون أن يتحكموا في موبايلي؟",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "لا. مع نسخة ScreenReach من هذا الموقع، يقدر الآخرون أن يروا موبايلك الأندرويد أو التلفزيون، لكن التحكم متاح في لابتوب ويندوز فقط."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "هل يعمل لو كان كل جهاز على واي فاي مختلف؟",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "نعم، يعمل من أي مكان فيه إنترنت. ونفس الواي فاي هو الأسرع."
+      "text": "نعم. ScreenReach يوصل جهازين على شبكتي واي فاي مختلفتين، بشرط أن يكون عند كل منهما إنترنت. ونفس الواي فاي هو الأسرع."
      }
     },
     {
@@ -77,7 +126,7 @@
      "name": "هل هو آمن؟",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "لا أحد يرى جهازك أو يلمسه قبل أن تضغط قبول، والاتصال مشفّر، وتقدر توقفه في أي لحظة."
+      "text": "لا أحد يرى جهازك أو يلمسه قبل أن تضغط قبول. على اللابتوب تقدر أن تختار السماح دائمًا لجهاز تثق به، فلا تُسأل عنه مرة أخرى. والاتصال مشفّر، وتقدر توقفه في أي لحظة."
      }
     },
     {
@@ -149,7 +198,7 @@
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" media="print" onload="this.media='all'">
 <style>
   :root {
     color-scheme: light; --blue: #2d9cdb; --ink: #0c1a24; --sun: #ffcf4a;
@@ -210,7 +259,7 @@
   .menu-open[aria-expanded="true"] svg { transform: rotate(180deg); }
   .menu { position: absolute; top: 100%; left: 0; right: 0; z-index: 10; background: var(--card); color: var(--text); border: 1px solid var(--card-line); border-radius: 22px; box-shadow: 0 30px 60px -20px #0c1a2466; padding: 32px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; opacity: 0; visibility: hidden; transform: translateY(-8px); transition: opacity .18s, transform .18s, visibility 0s .18s; }
   .menu.open { opacity: 1; visibility: visible; transform: none; transition: opacity .18s, transform .18s; }
-  .menu h3 { font-size: 15px; color: var(--blue); padding-bottom: 12px; margin-bottom: 10px; border-bottom: 1px solid var(--card-line); }
+  .menu .mh { display: block; font-weight: 800; line-height: 1.25; font-size: 15px; color: var(--blue); padding-bottom: 12px; margin-bottom: 10px; border-bottom: 1px solid var(--card-line); }
   .menu a { display: block; text-decoration: none; padding: 7px 0; font-weight: 400; }
   .menu a:hover { color: var(--blue); text-decoration: none; }
   .menu .feature { background: var(--mist); border-radius: 16px; padding: 18px; display: grid; align-content: start; gap: 8px; }
@@ -578,19 +627,19 @@
       </button>
     </nav>
     <div class="menu" id="menu">
-      <div><h3>المزايا</h3>
-        <a href="#why">مجاني وكل شيء مفتوح</a><a href="#how">سجّل الدخول بجوجل بدون استمارات</a><a href="#safe">ستُسأل دائمًا أولًا</a><a href="#safe">مشفّر طوال الطريق</a></div>
-      <div><h3>المميزات</h3>
+      <div><b class="mh">المزايا</b>
+        <a href="#why">مجاني بكل المميزات</a><a href="#how">سجّل الدخول بجوجل بدون استمارات</a><a href="#safe">ستُسأل أولًا</a><a href="#safe">مشفّر طوال الطريق</a></div>
+      <div><b class="mh">المميزات</b>
         <a href="#how">شاهد الشاشة وتحكم فيها</a><a href="#uses">اكتب بكيبورد حقيقي</a><a href="#uses">انسخ هنا والصق هناك</a><a href="#uses">أرسل الصور والملفات</a><a href="#uses">اسمع صوت الجهاز الآخر</a><a href="#uses">ومن واي فاي آخر أيضًا</a><a href="#uses">دردشة أثناء المشاركة</a><a href="#uses">سريعة أو عادية أو واضحة</a></div>
-      <div><h3>حسب احتياجك</h3>
+      <div><b class="mh">حسب احتياجك</b>
         <a href="#uses">اعرض موبايلك على اللابتوب</a><a href="#uses">استخدم اللابتوب وأنت على الكنبة</a><a href="#uses">ساعد شخصًا بعيدًا عنك</a><a href="#safe">أوقف الاتصال في أي لحظة</a></div>
-      <div class="feature"><h3>احصل على ScreenReach</h3><p>مجاني على أندرويد وويندوز. ثبّته على الجهازين.</p><a class="button dark" href="#download">شاهد التحميلات</a></div>
+      <div class="feature"><b class="mh">احصل على ScreenReach</b><p>مجاني على أندرويد وويندوز. ثبّته على الجهازين.</p><a class="button dark" href="#download">شاهد التحميلات</a></div>
     </div>
   </header>
   <div class="hero">
     <div>
-      <h1><span class="brand">ScreenReach</span>لابتوبك على موبايلك.<span class="line2">وموبايلك بين يديك.</span></h1>
-      <p><b>ScreenReach</b> برنامج تحكم عن بعد مجاني لأندرويد وويندوز والتلفزيون. شاهد شاشة اللابتوب واستخدمه من موبايلك أينما كنت. ويعمل في الاتجاه الآخر أيضًا: موبايلك على اللابتوب. مجاني وكل شيء مفتوح.</p>
+      <h1><span class="brand">ScreenReach</span> لابتوبك على موبايلك. <span class="line2">وموبايلك بين يديك.</span></h1>
+      <p><b>ScreenReach</b> برنامج تحكم عن بعد مجاني لأندرويد وويندوز والتلفزيون. شاهد شاشة اللابتوب واستخدمه من موبايلك أينما كنت. ويعمل في الاتجاه الآخر أيضًا: موبايلك على اللابتوب. مجاني بكل المميزات.</p>
       <div class="buttons">
         <a class="button dark" data-get="android" download><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M12 30a16 16 0 0 1 32 0z" fill="currentColor"/><path d="m16 15-4-6m28 6 4-6" stroke="currentColor" stroke-width="2.600" stroke-linecap="round"/><rect x="12" y="33" width="32" height="14" rx="4" fill="currentColor" opacity=".55"/></svg><span>حمّل لأندرويد<small>أندرويد 9 أو أحدث</small></span></a>
         <a class="button" data-get="windows" download><svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 11.5 24 9v17H6zM27 8.6 50 5.5V26H27zM6 29h18v17L6 43.5zM27 29h23v20.5L27 46.4z" fill="currentColor"/></svg><span>حمّل لويندوز<small>ويندوز 10 أو 11</small></span></a>
@@ -657,10 +706,10 @@
     <h2>لماذا ScreenReach؟</h2>
     <p>برنامج واحد صغير على موبايلك ولابتوبك، بدون أكواد طويلة ولا إعدادات صعبة.</p>
     <ul class="cards">
-      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M15 25l6 6 12-14" fill="none" stroke="#2d9cdb" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>مجاني وكل شيء مفتوح</h3><p>كل المميزات مجانية. بدون إعلانات، وبدون نسخة تجريبية تنتهي.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M15 25l6 6 12-14" fill="none" stroke="#2d9cdb" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>مجاني بكل المميزات</h3><p>بدون إعلانات، ولا شيء للشراء.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M14 20h18l-5-5M34 28H16l5 5" fill="none" stroke="#2d9cdb" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>في الاتجاهين</h3><p>استخدم اللابتوب من الموبايل، أو اعرض الموبايل على شاشة اللابتوب الكبيرة.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><text x="24" y="30" text-anchor="middle" font-size="16" font-weight="800" fill="#2d9cdb">123</text></svg><h3>عشرة أرقام فقط</h3><p>لكل جهاز عشرة أرقام خاصة به. وعلى نفس الواي فاي ستجده في القائمة مباشرة.</p></li>
-      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><rect x="15" y="22" width="18" height="13" rx="3" fill="#2d9cdb"/><path d="M19 22v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#2d9cdb" stroke-width="3"/></svg><h3>ستُسأل دائمًا أولًا</h3><p>لا أحد يرى جهازك أو يلمسه قبل أن تضغط قبول.</p></li>
+      <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><rect x="15" y="22" width="18" height="13" rx="3" fill="#2d9cdb"/><path d="M19 22v-4a5 5 0 0 1 10 0v4" fill="none" stroke="#2d9cdb" stroke-width="3"/></svg><h3>ستُسأل أولًا</h3><p>لا أحد يرى جهازك أو يلمسه قبل أن تضغط قبول، إلا إذا اخترت على اللابتوب السماح دائمًا لجهازه.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M12 21a17 17 0 0 1 24 0M16 26a11 11 0 0 1 16 0M20 31a5 5 0 0 1 8 0" fill="none" stroke="#2d9cdb" stroke-width="3" stroke-linecap="round"/></svg><h3>من أي واي فاي</h3><p>في البيت أو بعيدًا عنه، من أي مكان فيه إنترنت. ونفس الواي فاي هو الأسرع.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M14 17h20a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3H23l-6 5v-5h-3a3 3 0 0 1-3-3v-9a3 3 0 0 1 3-3z" fill="#2d9cdb"/></svg><h3>دردشة أثناء المساعدة</h3><p>أرسل الرسائل أثناء الاتصال، كما في مكالمة الفيديو.</p></li>
       <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#2d9cdb" opacity=".15"/><path d="M17 12h10l7 7v15a2 2 0 0 1-2 2H17a2 2 0 0 1-2-2V14a2 2 0 0 1 2-2z" fill="#2d9cdb"/><path d="M24 33v-9m-4 4 4-4 4 4" fill="none" stroke="#fff" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>أرسل الصور والملفات</h3><p>من الموبايل إلى اللابتوب والعكس، وبأي حجم. الشخص الآخر يضغط حفظ أولًا.</p></li>
@@ -735,8 +784,8 @@
     <div class="bar" aria-hidden="true">موبايلي يرى هذه الشاشة <i>إيقاف</i></div>
     <h2>أنت من يقرر من يدخل</h2>
     <ul>
-      <li><h3>لا شيء قبل موافقتك</h3><p>لا أحد يقدر أن يرى جهازك أو يلمسه حتى توافق.</p></li>
-      <li><h3>مشفّر طوال الطريق</h3><p>شاشتك وما تكتبه مشفّران من جهاز إلى جهاز. ومن واي فاي آخر يمران عبر خادمنا وهما مشفّران، فلا يستطيع الخادم قراءتهما أيضًا.</p></li>
+      <li><h3>لا شيء قبل موافقتك</h3><p>لا أحد يقدر أن يرى جهازك أو يلمسه حتى توافق. على اللابتوب تقدر أن تختار السماح دائمًا لجهاز تثق به.</p></li>
+      <li><h3>مشفّر طوال الطريق</h3><p>شاشتك وما تكتبه مشفّران من جهاز إلى جهاز. ومن واي فاي آخر يمران عبر خادمنا وهما مشفّران، فلا يستطيع الخادم قراءتهما أيضًا. ويعرض الجهازان نفس رمز الأمان، لتتأكد أن لا أحد بينكما.</p></li>
       <li><h3>زر الإيقاف دائمًا أمامك</h3><p>ترى أن شخصًا متصل بجهازك، وتقدر تنهي الاتصال فورًا.</p></li>
       <li><h3>الجهاز الصحيح في كل مرة</h3><p>لكل جهاز مفتاح سري خاص به وراء أرقامه العشرة. لو كان الجهاز الذي يرد ليس الذي كتبت أرقامه، يوقف ScreenReach الاتصال.</p></li>
       <li><h3>شاشتك لا تُسجَّل</h3><p>تذهب إلى الجهاز الآخر فقط ولا تُحفظ على أي خادم.</p></li>
@@ -748,10 +797,11 @@
   <section class="band faq" id="faq">
     <h2>أسئلة شائعة</h2>
     <div class="qs">
-      <details><summary>هل ScreenReach مجاني؟</summary><p>نعم. كل المميزات مجانية وبدون إعلانات. تحتاج فقط لتسجيل الدخول بحساب جوجل حتى يستطيع الآخرون الاتصال بجهازك.</p></details>
+      <details><summary>هل ScreenReach مجاني؟</summary><p>نعم. ScreenReach مجاني بكل مميزاته وبدون إعلانات. تحتاج فقط لتسجيل الدخول بحساب جوجل حتى يستطيع الآخرون الاتصال بجهازك.</p></details>
       <details><summary>هل أقدر أتحكم في اللابتوب من الموبايل؟</summary><p>نعم. ثبّت ScreenReach على موبايل أندرويد ولابتوب ويندوز، واكتب أرقام اللابتوب العشرة على الموبايل، ثم اضغط قبول على اللابتوب. إصبعك يحرّك الماوس، وتقدر تكتب بكيبورد الموبايل.</p></details>
-      <details><summary>هل يعمل لو كان كل جهاز على واي فاي مختلف؟</summary><p>نعم، يعمل من أي مكان فيه إنترنت. ونفس الواي فاي هو الأسرع.</p></details>
-      <details><summary>هل هو آمن؟</summary><p>لا أحد يرى جهازك أو يلمسه قبل أن تضغط قبول، والاتصال مشفّر، وتقدر توقفه في أي لحظة.</p></details>
+      <details><summary>هل يقدر الآخرون أن يتحكموا في موبايلي؟</summary><p>لا. مع نسخة ScreenReach من هذا الموقع، يقدر الآخرون أن يروا موبايلك الأندرويد أو التلفزيون، لكن التحكم متاح في لابتوب ويندوز فقط.</p></details>
+      <details><summary>هل يعمل لو كان كل جهاز على واي فاي مختلف؟</summary><p>نعم. ScreenReach يوصل جهازين على شبكتي واي فاي مختلفتين، بشرط أن يكون عند كل منهما إنترنت. ونفس الواي فاي هو الأسرع.</p></details>
+      <details><summary>هل هو آمن؟</summary><p>لا أحد يرى جهازك أو يلمسه قبل أن تضغط قبول. على اللابتوب تقدر أن تختار السماح دائمًا لجهاز تثق به، فلا تُسأل عنه مرة أخرى. والاتصال مشفّر، وتقدر توقفه في أي لحظة.</p></details>
       <details><summary>ماذا يحدث عندما يطلب شخص الاتصال؟</summary><p>جهازك يعرض من يطلب الاتصال وأرقامه العشرة، وينتظر ردك. اضغط قبول ليرى شاشتك، أو رفض فلا تتم مشاركة أي شيء. تقدر تجرّب ذلك في المثال بالأعلى.</p></details>
       <details><summary>هل البرنامج نفسه بالعربي؟</summary><p>نعم، من الإصدار 2.2. يفتح البرنامج بالإنجليزية أول مرة: افتح الإعدادات (Settings) واختر العربية من Language / اللغة. وقبل ذلك: Accept يعني قبول، و Decline يعني رفض، و Stop يعني إيقاف.</p></details>
       <details><summary>هل يعمل على الآيفون أو الماك؟</summary><p>ليس بعد. البرنامج متاح لأندرويد و Android TV و Google TV وويندوز 10 و 11.</p></details>
@@ -800,7 +850,7 @@
     <p class="later">الماك والآيفون ولينكس: ليس بعد.</p>
   </section>
 </main>
-<footer class="band"><span>ScreenReach من GHCcreation: تحكم عن بعد مجاني لأندرويد وويندوز والتلفزيون</span><a href="#guides">شروحات</a><a href="#help">مساعدة</a><a href="ar-privacy.html">الخصوصية</a><a href="./" lang="en" hreflang="en">English</a><a href="#">إلى الأعلى</a></footer>
+<footer class="band"><span>ScreenReach من GHCcreation: تحكم عن بعد مجاني لأندرويد وويندوز والتلفزيون</span><span>آخر تحديث: 1 يناير 2027</span><a href="#guides">شروحات</a><a href="#help">مساعدة</a><a href="ar-privacy.html">الخصوصية</a><a href="./" lang="en" hreflang="en">English</a><a href="#">إلى الأعلى</a></footer>
 
 <!-- Your account: filled in by the sign-in script at the end -->
 <div class="sheet" id="account" hidden>
@@ -850,7 +900,7 @@
         typed: 'الآن اضغط على السهم الأزرق للاتصال.',
         asking: 'لابتوب سامي يعرض من يطلب الاتصال. تخيّل أنك سامي: اضغط قبول أو رفض.',
         on: 'أنت ترى لابتوب سامي وتقدر تستخدمه من موبايلك. يقدر سامي أن يضغط إيقاف في أي لحظة، وتقدر أنت أن تضغط إنهاء الاتصال.',
-        no: 'سامي رفض، فلم تتم مشاركة أي شيء. هكذا يعمل دائمًا: لا اتصال بدون قبول.',
+        no: 'سامي رفض، فلم تتم مشاركة أي شيء. لا اتصال بدون قبول.',
         ended: 'انتهى الاتصال. جرّب الآن المثال الآخر: شخص يطلب الاتصال بك.',
       },
     },
@@ -966,7 +1016,7 @@
     windows: {
       file: online ? `${release}ScreenReach-Windows.exe` : '../App updates/ScreenReach-Laptop-2.3.exe',
       label: 'حمّل لويندوز', version: 'الإصدار 2.3', size: '108 ميجابايت', needs: 'ويندوز 10 أو 11',
-      how: '<b>قد يقول ويندوز "unknown publisher" (ناشر غير معروف).</b> اضغط More info ثم Run anyway. وفي أول مرة اسمح له على الشبكات الخاصة (private networks).',
+      how: '<b>قد يقول ويندوز "unknown publisher" (ناشر غير معروف)، لأن البرنامج ليس موقّعًا رقميًا بعد.</b> لو حمّلت الملف من هذا الموقع، اضغط More info ثم Run anyway. وفي أول مرة اسمح له على الشبكات الخاصة (private networks).',
     },
     android: {
       file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.3.apk',
