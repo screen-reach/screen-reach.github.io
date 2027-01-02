@@ -563,6 +563,67 @@
     .ui.box svg { width: 42px; height: 42px; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, .button { transition: none !important; } }
+
+  /* 2027-01-02, new look (Sherif: "dont put the desert drawing in the app [or] the website but change everything else"):
+     blue as the big colour, yellow for the button that connects, no desert or other shapes in the background; the page colours stay as they were. */
+  .top header, .top .hero { position: relative; z-index: 2; }
+  .top header { z-index: 5; }
+  :root.night .top .hero .try { background: var(--sun); }
+  .top .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-gap: 40px; gap: 40px; }
+  .top .hero > div { padding: 26px 0 84px; }
+  .top .hero .show { padding-bottom: 44px; }
+  .top .hero .try { margin-bottom: 14px; }
+  .top .hero p { margin: 20px 0 26px; max-width: 32em; }
+  .top .hero p.try { margin: 0 0 14px; }
+  .top .hero .free { margin: 14px 0 0; }
+  .top h1 { color: #fff; font-size: 54px; font-size: clamp(38px, 4.3vw, 60px); line-height: 1.02; }
+  [dir=rtl] .top h1 { line-height: 1.25; }
+  .top h1 .brand, .top .hero h1 .line2 { color: var(--ink); }
+  :root.night .top h1 .brand { color: #fff; }
+  :root.night .top .hero h1 .line2 { color: #8fd0f2; }
+  .top .hero .buttons { flex-wrap: nowrap; }
+  .top .hero .buttons .button { flex: 1 1 0; min-height: 72px; padding: 10px 14px; gap: 10px; font-size: 16px; border-radius: 16px; box-shadow: none; }
+  .top .hero .buttons .button svg { width: 28px; height: 28px; }
+  .top .hero .buttons .button small { font-size: 13px; }
+
+  /* Why: two big colour fields, three cards, four quiet ones */
+  .why .cards { grid-template-columns: repeat(12, minmax(0, 1fr)); grid-gap: 16px; gap: 16px; }
+  .why .cards li { grid-column: span 3; border: 0; border-top: 2px solid var(--line); border-radius: 0; background: none; padding: 22px 6px; }
+  .why .cards li:nth-child(-n+5) { grid-column: span 4; border: 0; border-radius: 24px; background: var(--mist); padding: 28px; }
+  .why .cards li:nth-child(-n+2) { grid-column: span 6; min-height: 290px; padding: 36px 40px; display: flex; flex-direction: column; justify-content: flex-end; background: var(--blue); color: var(--ink); }
+  .why .cards li:nth-child(2) { background: var(--sun); }
+  .why .cards li:nth-child(-n+2) h3 { margin-top: 18px; font-size: 34px; line-height: 1.12; letter-spacing: -.02em; }
+  [dir=rtl] .why .cards li:nth-child(-n+2) h3 { letter-spacing: 0; line-height: 1.35; }
+  .why .cards li:nth-child(-n+2) p { color: var(--ink); font-size: 19px; max-width: 24em; }
+  .why .cards li:nth-child(-n+2) svg { width: 88px; height: 88px; margin-bottom: auto; flex: none; }
+  .why .cards li:nth-child(-n+2) svg circle { fill: #fff; opacity: 1; }
+  .why .cards li:nth-child(-n+2) svg path { stroke: var(--ink); }
+
+  /* The small drawings of the app, as it looks now */
+  .shot { background: var(--blue); }
+  :root.night .shot { background: #10395a; }
+  .ui { background: #0b141b; }
+  .ui strong { color: #fff; }
+  .ui.box svg rect { fill: var(--sun); }
+  .pick i + i, .scr .pick button + button, .scr .again { background: var(--sun); }
+  .scr, .dlaptop .scr { background: #0b141b; }
+  .scr .tile, .dlaptop .scr .tile { background: var(--blue); color: var(--ink); }
+  .scr .tile .num { color: #fff; }
+  .scr .tile .lab, .scr .tile .ok { color: var(--ink); }
+  .scr .tile .ok::before { background: var(--ink); }
+  .scr .field { background: #16242e; }
+  .scr .go.on { background: var(--sun); }
+  @media (max-width: 860px) {
+    .band.top { padding-top: 0; padding-bottom: 0; }
+    .top .hero { grid-template-columns: minmax(0, 1fr); grid-gap: 0; gap: 0; }
+    .top .hero > div { padding: 12px 0 26px; }
+    .top .hero .show { padding-bottom: 34px; }
+    .top .hero .buttons { flex-wrap: wrap; }
+    .top .hero .buttons .button { flex: 1 1 100%; min-height: 64px; font-size: 18px; }
+    .why .cards li:nth-child(n) { grid-column: 1 / -1; }
+    .why .cards li:nth-child(-n+2) { min-height: 220px; padding: 26px; }
+    .why .cards li:nth-child(-n+2) h3 { font-size: 27px; }
+  }
 </style>
 <!-- Visitor counter (GoatCounter, free, no cookies). It ignores visits from this laptop's file (file://). -->
 <script data-goatcounter="https://screenreach.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -733,7 +794,7 @@
     <p>This is what ScreenReach looks like on a Windows laptop, on an Android phone and on a TV.</p>
     <div class="shots">
       <figure><img src="shot-laptop.png" width="1024" height="661" loading="lazy" alt="ScreenReach on Windows: this laptop's numbers on the left, and a box to type another device's numbers at the top"><figcaption>ScreenReach for Windows</figcaption></figure>
-      <figure class="phone"><img src="shot-phone.png" width="800" height="836" loading="lazy" alt="ScreenReach on Android: the home screen with a box to type another device's numbers"><figcaption>ScreenReach for Android</figcaption></figure>
+      <figure class="phone"><img src="shot-phone.png" width="800" height="930" loading="lazy" alt="ScreenReach on Android: the home screen with a box to type another device's numbers"><figcaption>ScreenReach for Android</figcaption></figure>
       <figure class="tvset"><div class="set"><img src="shot-tv.png" width="1920" height="1080" loading="lazy" alt="ScreenReach on a TV: the TV's own numbers and a box to type another device's numbers on the left, recent sessions and the devices on this Wi-Fi on the right"></div><div class="stand" aria-hidden="true"></div><figcaption>ScreenReach for Android TV and Google TV</figcaption></figure>
     </div>
   </section>
@@ -808,7 +869,7 @@
     <p class="later">Mac, iPhone and Linux: not yet.</p>
   </section>
 </main>
-<footer class="band"><span>ScreenReach by GHCcreation: free remote control for Android, Windows and Android TV</span><span>Updated 1 January 2027</span><a href="#guides">Guides</a><a href="#help">Help</a><a href="privacy.html">Privacy</a><a href="arabic.html" lang="ar" hreflang="ar">العربية</a><a href="#">Back to top</a></footer>
+<footer class="band"><span>ScreenReach by GHCcreation: free remote control for Android, Windows and Android TV</span><span>Updated 2 January 2027</span><a href="#guides">Guides</a><a href="#help">Help</a><a href="privacy.html">Privacy</a><a href="arabic.html" lang="ar" hreflang="ar">العربية</a><a href="#">Back to top</a></footer>
 
 <!-- Your account: filled in by the sign-in script at the end -->
 <div class="sheet" id="account" hidden>
@@ -972,19 +1033,19 @@
   const release = 'https://screen-reach-downloads.ghc-remote-1kf4d.workers.dev/';
   const apps = {
     windows: {
-      file: online ? `${release}ScreenReach-Windows.exe` : '../App updates/ScreenReach-Laptop-2.3.exe',
-      label: 'Download for Windows', version: 'Version 2.3', size: '108 MB', needs: 'Windows 10 or 11',
+      file: online ? `${release}ScreenReach-Windows.exe` : '../App updates/ScreenReach-Laptop-2.5.exe',
+      label: 'Download for Windows', version: 'Version 2.5', size: '108 MB', needs: 'Windows 10 or 11',
       how: '<b>Windows may say "unknown publisher", because the app is not code-signed yet.</b> If you got the file from this website, press More info, then Run anyway. The first time, allow it on private networks.',
     },
     android: {
-      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.3.apk',
-      label: 'Download for Android', version: 'Version 2.4', size: '27 MB', needs: 'Android 9 or newer',
+      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.5.apk',
+      label: 'Download for Android', version: 'Version 2.5', size: '27 MB', needs: 'Android 9 or newer',
       how: '<b>Open the file when it has downloaded.</b> If Android asks, allow installing apps from your browser. With this version others can see your phone, but not control it; you can still control other devices from it. Had an older ScreenReach from this site? Uninstall it first.',
     },
     // Android TV / Google TV: the same file as the phone; on a TV the app changes its look for the remote.
     tv: {
-      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.3.apk',
-      label: 'Download for TV', version: 'Version 2.4', size: '27 MB', needs: 'Android TV or Google TV',
+      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.5.apk',
+      label: 'Download for TV', version: 'Version 2.5', size: '27 MB', needs: 'Android TV or Google TV',
       how: '<b>The same app as for phones: on a TV it works with the remote.</b> Easiest way: on the TV, get the free Downloader app from the Play Store, open it and type screen-reach.github.io, then pick TV here and download. If the TV asks, allow installing apps from Downloader. Others can see the TV\'s screen, and you can use your other devices from the TV.',
     },
   };

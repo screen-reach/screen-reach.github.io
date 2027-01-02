@@ -560,6 +560,67 @@
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, .button { transition: none !important; } }
 
+  /* 2027-01-02, new look (Sherif: "dont put the desert drawing in the app [or] the website but change everything else"):
+     blue as the big colour, yellow for the button that connects, no desert or other shapes in the background; the page colours stay as they were. */
+  .top header, .top .hero { position: relative; z-index: 2; }
+  .top header { z-index: 5; }
+  :root.night .top .hero .try { background: var(--sun); }
+  .top .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-gap: 40px; gap: 40px; }
+  .top .hero > div { padding: 26px 0 84px; }
+  .top .hero .show { padding-bottom: 44px; }
+  .top .hero .try { margin-bottom: 14px; }
+  .top .hero p { margin: 20px 0 26px; max-width: 32em; }
+  .top .hero p.try { margin: 0 0 14px; }
+  .top .hero .free { margin: 14px 0 0; }
+  .top h1 { color: #fff; font-size: 54px; font-size: clamp(38px, 4.3vw, 60px); line-height: 1.02; }
+  [dir=rtl] .top h1 { line-height: 1.25; }
+  .top h1 .brand, .top .hero h1 .line2 { color: var(--ink); }
+  :root.night .top h1 .brand { color: #fff; }
+  :root.night .top .hero h1 .line2 { color: #8fd0f2; }
+  .top .hero .buttons { flex-wrap: nowrap; }
+  .top .hero .buttons .button { flex: 1 1 0; min-height: 72px; padding: 10px 14px; gap: 10px; font-size: 16px; border-radius: 16px; box-shadow: none; }
+  .top .hero .buttons .button svg { width: 28px; height: 28px; }
+  .top .hero .buttons .button small { font-size: 13px; }
+
+  /* Why: two big colour fields, three cards, four quiet ones */
+  .why .cards { grid-template-columns: repeat(12, minmax(0, 1fr)); grid-gap: 16px; gap: 16px; }
+  .why .cards li { grid-column: span 3; border: 0; border-top: 2px solid var(--line); border-radius: 0; background: none; padding: 22px 6px; }
+  .why .cards li:nth-child(-n+5) { grid-column: span 4; border: 0; border-radius: 24px; background: var(--mist); padding: 28px; }
+  .why .cards li:nth-child(-n+2) { grid-column: span 6; min-height: 290px; padding: 36px 40px; display: flex; flex-direction: column; justify-content: flex-end; background: var(--blue); color: var(--ink); }
+  .why .cards li:nth-child(2) { background: var(--sun); }
+  .why .cards li:nth-child(-n+2) h3 { margin-top: 18px; font-size: 34px; line-height: 1.12; letter-spacing: -.02em; }
+  [dir=rtl] .why .cards li:nth-child(-n+2) h3 { letter-spacing: 0; line-height: 1.35; }
+  .why .cards li:nth-child(-n+2) p { color: var(--ink); font-size: 19px; max-width: 24em; }
+  .why .cards li:nth-child(-n+2) svg { width: 88px; height: 88px; margin-bottom: auto; flex: none; }
+  .why .cards li:nth-child(-n+2) svg circle { fill: #fff; opacity: 1; }
+  .why .cards li:nth-child(-n+2) svg path { stroke: var(--ink); }
+
+  /* The small drawings of the app, as it looks now */
+  .shot { background: var(--blue); }
+  :root.night .shot { background: #10395a; }
+  .ui { background: #0b141b; }
+  .ui strong { color: #fff; }
+  .ui.box svg rect { fill: var(--sun); }
+  .pick i + i, .scr .pick button + button, .scr .again { background: var(--sun); }
+  .scr, .dlaptop .scr { background: #0b141b; }
+  .scr .tile, .dlaptop .scr .tile { background: var(--blue); color: var(--ink); }
+  .scr .tile .num { color: #fff; }
+  .scr .tile .lab, .scr .tile .ok { color: var(--ink); }
+  .scr .tile .ok::before { background: var(--ink); }
+  .scr .field { background: #16242e; }
+  .scr .go.on { background: var(--sun); }
+  @media (max-width: 860px) {
+    .band.top { padding-top: 0; padding-bottom: 0; }
+    .top .hero { grid-template-columns: minmax(0, 1fr); grid-gap: 0; gap: 0; }
+    .top .hero > div { padding: 12px 0 26px; }
+    .top .hero .show { padding-bottom: 34px; }
+    .top .hero .buttons { flex-wrap: wrap; }
+    .top .hero .buttons .button { flex: 1 1 100%; min-height: 64px; font-size: 18px; }
+    .why .cards li:nth-child(n) { grid-column: 1 / -1; }
+    .why .cards li:nth-child(-n+2) { min-height: 220px; padding: 26px; }
+    .why .cards li:nth-child(-n+2) h3 { font-size: 27px; }
+  }
+
   /* Arabic: right to left. Arabic letters are joined, so no letter spacing; lines need more height. */
   h1, h2, h1 .brand, .scr .lab { letter-spacing: 0; }
   h1, h2 { line-height: 1.35; }
@@ -775,7 +836,7 @@
     <p>هكذا يبدو ScreenReach على لابتوب ويندوز وعلى موبايل أندرويد وعلى التلفزيون.</p>
     <div class="shots">
       <figure><img src="shot-laptop-ar.png" width="1024" height="661" loading="lazy" alt="ScreenReach على ويندوز: أرقام اللابتوب على اليمين، وخانة لكتابة أرقام جهاز آخر في الأعلى"><figcaption>ScreenReach لويندوز</figcaption></figure>
-      <figure class="phone"><img src="shot-phone-ar.png" width="800" height="800" loading="lazy" alt="ScreenReach على أندرويد: الشاشة الرئيسية وفيها خانة لكتابة أرقام جهاز آخر"><figcaption>ScreenReach لأندرويد</figcaption></figure>
+      <figure class="phone"><img src="shot-phone-ar.png" width="800" height="930" loading="lazy" alt="ScreenReach على أندرويد: الشاشة الرئيسية وفيها خانة لكتابة أرقام جهاز آخر"><figcaption>ScreenReach لأندرويد</figcaption></figure>
       <figure class="tvset"><div class="set"><img src="shot-tv-ar.png" width="1920" height="1080" loading="lazy" alt="ScreenReach على التلفزيون: أرقام التلفزيون وخانة لكتابة أرقام جهاز آخر على اليمين، والاتصالات الأخيرة والأجهزة على نفس الواي فاي على اليسار"></div><div class="stand" aria-hidden="true"></div><figcaption>ScreenReach لتلفزيون Android TV و Google TV</figcaption></figure>
     </div>
   </section>
@@ -850,7 +911,7 @@
     <p class="later">الماك والآيفون ولينكس: ليس بعد.</p>
   </section>
 </main>
-<footer class="band"><span>ScreenReach من GHCcreation: تحكم عن بعد مجاني لأندرويد وويندوز والتلفزيون</span><span>آخر تحديث: 1 يناير 2027</span><a href="#guides">شروحات</a><a href="#help">مساعدة</a><a href="ar-privacy.html">الخصوصية</a><a href="./" lang="en" hreflang="en">English</a><a href="#">إلى الأعلى</a></footer>
+<footer class="band"><span>ScreenReach من GHCcreation: تحكم عن بعد مجاني لأندرويد وويندوز والتلفزيون</span><span>آخر تحديث: 2 يناير 2027</span><a href="#guides">شروحات</a><a href="#help">مساعدة</a><a href="ar-privacy.html">الخصوصية</a><a href="./" lang="en" hreflang="en">English</a><a href="#">إلى الأعلى</a></footer>
 
 <!-- Your account: filled in by the sign-in script at the end -->
 <div class="sheet" id="account" hidden>
@@ -1014,19 +1075,19 @@
   const release = 'https://screen-reach-downloads.ghc-remote-1kf4d.workers.dev/';
   const apps = {
     windows: {
-      file: online ? `${release}ScreenReach-Windows.exe` : '../App updates/ScreenReach-Laptop-2.3.exe',
-      label: 'حمّل لويندوز', version: 'الإصدار 2.3', size: '108 ميجابايت', needs: 'ويندوز 10 أو 11',
+      file: online ? `${release}ScreenReach-Windows.exe` : '../App updates/ScreenReach-Laptop-2.5.exe',
+      label: 'حمّل لويندوز', version: 'الإصدار 2.5', size: '108 ميجابايت', needs: 'ويندوز 10 أو 11',
       how: '<b>قد يقول ويندوز "unknown publisher" (ناشر غير معروف)، لأن البرنامج ليس موقّعًا رقميًا بعد.</b> لو حمّلت الملف من هذا الموقع، اضغط More info ثم Run anyway. وفي أول مرة اسمح له على الشبكات الخاصة (private networks).',
     },
     android: {
-      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.3.apk',
-      label: 'حمّل لأندرويد', version: 'الإصدار 2.4', size: '27 ميجابايت', needs: 'أندرويد 9 أو أحدث',
+      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.5.apk',
+      label: 'حمّل لأندرويد', version: 'الإصدار 2.5', size: '27 ميجابايت', needs: 'أندرويد 9 أو أحدث',
       how: '<b>افتح الملف بعد انتهاء التحميل.</b> لو سألك أندرويد، اسمح بتثبيت التطبيقات من المتصفح. مع هذه النسخة يرى الآخرون موبايلك ولا يتحكمون فيه، وتقدر أنت أن تتحكم في الأجهزة الأخرى منه. لو كان عندك إصدار قديم من هذا الموقع، احذفه أولًا.',
     },
     // Android TV / Google TV: the same file as the phone; on a TV the app changes its look for the remote.
     tv: {
-      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.3.apk',
-      label: 'حمّل للتلفزيون', version: 'الإصدار 2.4', size: '27 ميجابايت', needs: 'Android TV أو Google TV',
+      file: online ? `${release}ScreenReach.apk` : '../App updates/ScreenReach-2.5.apk',
+      label: 'حمّل للتلفزيون', version: 'الإصدار 2.5', size: '27 ميجابايت', needs: 'Android TV أو Google TV',
       how: '<b>نفس برنامج الموبايل، ويعمل على التلفزيون بالريموت.</b> أسهل طريقة: على التلفزيون، ثبّت تطبيق Downloader المجاني من متجر Play، وافتحه واكتب فيه <span class="n">screen-reach.github.io</span> ثم اختر TV وحمّل. لو سألك التلفزيون، اسمح بتثبيت التطبيقات من Downloader. يقدر الآخرون أن يروا شاشة التلفزيون، وتقدر أنت أن تستخدم أجهزتك الأخرى منه.',
     },
   };
